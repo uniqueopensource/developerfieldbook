@@ -27,6 +27,10 @@ Create README.md before staging. If Git asks for author info, follow [GitHub’s
 | Draw a flow or write docs | [Mermaid](https://mermaid.js.org/) and [MkDocs](https://www.mkdocs.org/) | Hosted access control or team editing is required. |
 | Choose code hosting | [GitHub](https://github.com/pricing), [GitLab](https://about.gitlab.com/pricing/), [Codeberg](https://codeberg.org/) | Look at privacy, storage, CI minutes and host policies. |
 
+## Start a .NET app and its dependencies together
+
+[Aspire](https://aspire.dev/). Run a small local API and data dependency, then stop the dependency and inspect the resulting failure. Keep the development dashboard private and check separately what your deployment platform supports.
+
 ## Troubleshoot in five minutes
 
 Check the tool version, working folder, exact command, first useful error line, and whether the problem reproduces in a fresh folder. For a web request, check the URL, status, and response in the Network tab. For shared bug reports, include a small sample without personal data or secrets. When a CI job differs from your laptop, compare runtime version, environment variables and filesystem paths first.
