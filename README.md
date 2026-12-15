@@ -1,5 +1,16 @@
 # Developer Fieldbook 2027
 
+**[Open the full handbook →](docs/README.md)**
+
+| Learn | Build | Ship |
+| --- | --- | --- |
+| [Workstation and Git](docs/setup.md) | [Web UI and visual builders](docs/web.md) | [Hosting and releases](docs/deployment.md) |
+| [Languages and frameworks](docs/languages.md) | [Data, mobile and desktop](docs/apps-data.md) | [Testing and collaboration](docs/quality.md) |
+| [Student paths and projects](docs/learning.md) | [Games and creative tools](docs/games.md) | [AI tools, agents and prices](docs/ai.md) |
+
+[Suggest a correction or add a tool](CONTRIBUTING.md)
+
+
 **A practical guide to building software, games, and AI projects.** Pick a project, choose a stack you can afford, and find the official docs without sorting through a directory of ads.
 
 Maintained by [UniqueOSS](https://uniqueoss.com/) · Started by [Kamana Phanindra Reddy](https://github.com/KPhanindraReddy) · Pricing snapshot: **15 December 2026**
