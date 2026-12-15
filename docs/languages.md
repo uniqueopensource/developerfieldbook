@@ -23,6 +23,10 @@ py -m venv .venv
 
 Save app.py with the line print(sum([18, 24, 31])). Run .\.venv\Scripts\python.exe app.py. On macOS/Linux use python3 -m venv .venv and .venv/bin/python app.py. Expected output: 73. Using the environment’s executable directly avoids changing PowerShell’s execution policy. Next, read the [Python tutorial](https://docs.python.org/3/tutorial/) and build a CSV checker. Keep identifiers such as 00974 as text.
 
+## Check formatting in a .NET repository
+
+[dotnet format](https://learn.microsoft.com/en-us/dotnet/core/tools/dotnet-format). Run a verification against a small solution with an intended formatting violation. Confirm the CLI reports the problem and does not unexpectedly rewrite files during CI.
+
 ## TypeScript and React: run a web page
 
 Install a supported [Node.js LTS](https://nodejs.org/en/download) that meets [Vite’s requirements](https://vite.dev/guide/).
