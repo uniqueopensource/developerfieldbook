@@ -1,8 +1,8 @@
 # Developer Toolkit A–Z
 
-![UniqueOSS Developer Toolkit A–Z: languages, web, mobile, games, AI tools, testing and deployment](assets/toolkit-banner.svg)
+![UniqueOSS Developer Toolkit A–Z: languages, web, mobile, games, AI tools, testing and deployment](assets/toolkit-banner.svg)**[Open the full handbook →](docs/README.md)**
 
-**[Open the full handbook →](docs/README.md)**
+[Tool directory](docs/tool-directory.md) · [Role roadmaps](docs/roadmaps.md) · [Self-hosted software](docs/self-hosted.md) · [Discovery library and sources](docs/discovery.md)
 
 | Learn | Build | Ship |
 | --- | --- | --- |
