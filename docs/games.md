@@ -37,3 +37,12 @@ In CREDITS.md, record creator, original URL, license and version, required attri
 ## Publish
 
 Start with a playable [itch.io](https://itch.io/docs/creators/payments) demo. If you sell, account for seller-selected revenue share and payment-processing fees. [Steam Direct](https://partner.steamgames.com/doc/gettingstarted/appfee) charges US$100 or equivalent per app, recoupable after US$1,000 in adjusted gross revenue. Review current terms and onboarding before budgeting. Add an original screenshot, controls, supported platforms, known issues and credits.
+
+## Move level layout out of your code
+
+| Need | Tool | First check |
+| --- | --- | --- |
+| Paint levels with reusable tiles and place objects separately | [Tiled](https://doc.mapeditor.org/en/latest/manual/introduction/) | Make one tile layer and one object layer for spawn and exit. Confirm your importer supports the map orientation, tile format, and object properties before making more maps. |
+| Paint collision zones and place entities with typed fields | [LDtk](https://ldtk.io/) | Use an integer-grid layer for walls and an entity layer for spawn points. Check that your engine's importer supports the selected LDtk export and reads the fields you use. |
+
+Use either editor to make one room with a wall, a spawn, and an exit. Move the exit in the editor and reload the game without touching source code. A good first import preserves collision and entity positions. Open the exported game from a fresh folder to catch missing tilesets or absolute asset paths.
