@@ -2,6 +2,10 @@
 
 [Fieldbook home](../README.md) · [All guides](README.md)
 
+## Run Rust tests with explicit retries and isolation
+
+[cargo-nextest](https://nexte.st/). Try one suite with several independent tests and one deliberate failure. Verify the nonzero status reaches CI and keep Cargo's separate doctest path where needed.
+
 ## Measure your own staging service under expected load
 
 | Need | Tool | Small test |
