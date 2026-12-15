@@ -12,6 +12,10 @@ Choose one path first. Every example runs locally with no paid account. Install 
 | C# services and Windows apps | [.NET SDK](https://dotnet.microsoft.com/download), [ASP.NET Core](https://learn.microsoft.com/en-us/aspnet/core/), [NuGet](https://learn.microsoft.com/en-us/nuget/) | [xUnit](https://xunit.net/) |
 | Rust CLI or Go service | [Cargo](https://doc.rust-lang.org/cargo/) or [Go modules](https://go.dev/ref/mod) | cargo test or go test ./... |
 
+## Make Java formatting a reviewable check
+
+[Spotless](https://github.com/diffplug/spotless). Pin the formatter and run its check on a small module with intentionally inconsistent whitespace. Compare the corrected diff before enabling enforcement across older code.
+
 ## Python: run an isolated script
 
 Install [Python](https://www.python.org/downloads/). On Windows PowerShell run:
