@@ -2,6 +2,10 @@
 
 [Fieldbook home](../README.md) · [All guides](README.md)
 
+## Prototype 2D graphics outside a full engine
+
+[PixiJS](https://pixijs.com/). Draw and animate a small grid of sprites and test resizing. Keep collision and game state separate; a renderer does not provide every part of a game engine.
+
 ## Choose an engine
 
 | Project | Start with | License or cost to check |
