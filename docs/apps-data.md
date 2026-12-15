@@ -12,6 +12,10 @@
 | Cross-platform mobile | [Flutter](https://docs.flutter.dev/) or [React Native](https://reactnative.dev/docs/getting-started) | Platform-specific signing, accessibility and package support still apply. |
 | Desktop utility | [.NET Windows desktop](https://learn.microsoft.com/en-us/dotnet/desktop/), [Tauri](https://v2.tauri.app/start/) or [Electron](https://www.electronjs.org/docs/latest/) | Compare installer size, target OS, updates and stability on smaller screens. |
 
+## Check rerun behavior in a Python dashboard
+
+[Streamlit](https://docs.streamlit.io/). Make a small synthetic CSV summary with a date filter and a download. Change the filter twice and confirm the export matches the visible result rather than a stale cached run. Use local test credentials and synthetic files.
+
 ## Exchange typed tables without relying on CSV inference
 
 [Apache Arrow IPC](https://arrow.apache.org/docs/python/ipc.html) can preserve an explicit table schema for a handoff between compatible programs. Use it when an intermediate file is losing types on import, not merely because it is newer than CSV.
