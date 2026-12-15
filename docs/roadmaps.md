@@ -17,6 +17,23 @@ Pick one role and build a small project rather than collecting badges for every 
 | Defensive software security | Secrets, least privilege, dependencies, threat modeling | Harden a sample app you control | Document which checks ran, remediate issues, and verify logging avoids secrets. | [OWASP application security guidance](https://cheatsheetseries.owasp.org/) |
 | 2D game developer | Scenes, input, collision, assets and export | One playable level with a restart action | Browser or desktop export works on another device, with credits. | [Godot first 2D game](https://docs.godotengine.org/en/stable/getting_started/first_2d_game/index.html) |
 
+## Prototype a Go-backed desktop app
+
+[Wails](https://github.com/wailsapp/wails). Connect a single Go function to a small UI and check how an error crosses the boundary. Build on the platforms you intend to ship; verify any WebView and compiler prerequisites on a fresh machine.
+
+## Pick a mobile app starting point based on what you already have
+
+| Starting point | Tool | Small test |
+| --- | --- | --- |
+| A new React Native app | [Expo](https://docs.expo.dev/) | Open an installable development build on a real phone. Check that the specific native feature you need works outside the simulator. Review hosted build limits if opting into cloud services. |
+| An existing browser app you want to bring to mobile | [Capacitor](https://capacitorjs.com/docs) | Package one existing web screen, try Back and keyboard behavior, then check a native plugin on the target OS. A web layout does not automatically feel native. |
+
+Use the smallest physical-device test that exercises the feature you cannot fake on a desktop.
+
+## Sketch the handoff between two services
+
+[Excalidraw](https://github.com/excalidraw/excalidraw). Sketch an API, worker and database before picking infrastructure. Label each arrow with what crosses the boundary, then export an editable copy so someone else can change it without redrawing.
+
 ## One useful milestone per week
 
 1. **Setup:** Pin your runtime and commit a working hello-world version. Start with the [language setup guide](languages.md).
