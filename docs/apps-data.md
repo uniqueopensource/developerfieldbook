@@ -27,6 +27,10 @@ Make two fake weekly stock CSVs. Read both, map SKU and Item Code to one ID fiel
 Start with one flow: select a file, inspect results, then save a copy. Test cancel, an unreadable file, large text scale, a small window, and offline behavior. Report permission requirements in plain language. On mobile, test rotation/background-and-return and an older supported device. On desktop, try a fresh install and an update without overwriting user settings. Follow the [store release checklist](deployment.md#desktop-and-mobile-releases).
 
 
+## Add embedded search to a local application
+
+[SQLite FTS5](https://www.sqlite.org/fts5.html). Index a dozen synthetic notes. Verify a phrase match, no match, then deletion and update. Confirm the SQLite library that ships with your app supports the extension.
+
 ## Choose a chart tool you can share with another developer
 
 | Need | Tool | Small test |
