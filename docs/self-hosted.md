@@ -26,6 +26,14 @@ Self-hosting gives you control of the server and data. It also makes you respons
 | Local AI UI | [Open WebUI](https://docs.openwebui.com/) with [Ollama](https://ollama.com/) | Check project and model licenses, memory and where requests go. Avoid exposing your endpoint publicly. |
 | Search and indexing | [Meilisearch](https://www.meilisearch.com/docs), [Typesense](https://typesense.org/docs/) | Measure index storage and decide how to rebuild if a drive fails. |
 
+## Check that a snapshot can actually be restored
+
+| Need | Tool | First check |
+| --- | --- | --- |
+| Create encrypted snapshots across supported storage backends | [Kopia](https://kopia.io/docs/getting-started/) | Disconnect from the original test folder after taking a snapshot. Restore a directory to a separate folder using the recovery credentials. |
+
+A completed backup is not a recovery test. Store recovery credentials separately, estimate restore time, and check which folders and permissions are included.
+
 ## Starter project: a private team wiki
 
 1. Pick a supported install method from the chosen project’s official docs. Record the version and platform; use a private lab and made-up content.
