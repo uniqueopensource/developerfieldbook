@@ -1,0 +1,21 @@
+# Developer Fieldbook: documentation
+
+[Fieldbook home](../README.md)
+
+Pick a small project and follow the path from setup to release. Each guide includes practical steps and official sources instead of just tool names.
+
+| Chapter | What you can do with it |
+| --- | --- |
+| [1. Workstation setup and Git](setup.md) | Install essentials, make a first commit, debug common setup issues. |
+| [2. Programming languages and frameworks](languages.md) | Run a first Python, React, Java, C#, Rust, or Go project and compare other paths. |
+| [3. Web UI, design and visual builders](web.md) | Choose UI libraries, make an accessible page, or evaluate a no-code tool. |
+| [4. Data, mobile and desktop apps](apps-data.md) | Build a CSV workflow or test an app across devices and first installs. |
+| [5. Games and creative tools](games.md) | Choose an engine, license assets, and ship a playable first level. |
+| [6. AI and coding agents](ai.md) | Compare plans, worldwide API rates, local inference, and a repeatable agent test. |
+| [7. Hosting, deployment and releases](deployment.md) | Pick a host by workload and budget, publish, and plan a rollback. |
+| [8. Testing and collaboration](quality.md) | Choose useful tests, prepare a release, and report evidence in a PR. |
+| [9. Learning and student projects](learning.md) | Follow a four-week plan, check education benefits, and build a portfolio. |
+
+**Suggested paths:** Student → 1, 2, 9. App builder → 1, 3 or 4, 7, 8. Game creator → 5 and 8. AI developer → 2, 6 and 8.
+
+Documentation structure inspired by [Developer Starter Pack 2027](https://github.com/DMS-Menula/developer-starter-pack-2027). These guides are independently written and point to first-party references. For additions or corrections, see the [contribution guide](../CONTRIBUTING.md).
