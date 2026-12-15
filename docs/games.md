@@ -34,6 +34,15 @@
 
 In CREDITS.md, record creator, original URL, license and version, required attribution, and modifications. Use placeholders or assets you made if rights are unclear.
 
+## Make a small sprite that still looks sharp in-game
+
+| Need | Tool | Small test |
+| --- | --- | --- |
+| Desktop pixel-art editing with animation frames | [Aseprite](https://aseprite.org/docs/) | Make a four-frame walk cycle and export a sprite sheet. Review the tool's distribution and license terms if building from source or sharing the editor. |
+| Try basic drawing and animation in a browser | [Piskel](https://www.piskelapp.com/) | Draw idle and walk frames on the same canvas size. Export a sprite sheet and check transparency and frame order in the engine. |
+
+Preview at the game scale using nearest-neighbor rendering when appropriate, and try the cycle on light and dark backgrounds.
+
 ## Publish
 
 Start with a playable [itch.io](https://itch.io/docs/creators/payments) demo. If you sell, account for seller-selected revenue share and payment-processing fees. [Steam Direct](https://partner.steamgames.com/doc/gettingstarted/appfee) charges US$100 or equivalent per app, recoupable after US$1,000 in adjusted gross revenue. Review current terms and onboarding before budgeting. Add an original screenshot, controls, supported platforms, known issues and credits.
