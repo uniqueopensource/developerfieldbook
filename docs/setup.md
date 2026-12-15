@@ -51,3 +51,7 @@ These tools apply to supported shell dialects, not PowerShell. Keep a test for a
 | Share a project command across shells | [Task](https://taskfile.dev/) | Put one existing test command in a Taskfile and try it from a fresh checkout on the OSes your team supports. Keep command dependencies explicit. |
 
 Choose one hook runner at most. Review hook commands like any other dependency, prefer non-modifying checks in CI, and avoid executing unreviewed hook configurations from repositories you do not trust.
+
+## Measure caching in a JavaScript monorepo
+
+[Turborepo](https://turborepo.dev/docs). Run one task twice, change an input file, and verify only dependent tasks rerun. Check that outputs and environment inputs are declared correctly before sharing any cache.
