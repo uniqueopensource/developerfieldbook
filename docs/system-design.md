@@ -36,3 +36,12 @@ Three workers would nominally process 1.5 reports/sec. Measure before relying on
 - Feed one synthetic job per second for ten minutes. Compare one worker with three, record queue age and completion p95, and explain the next bottleneck.
 
 Upstream references: [System Design Primer](https://github.com/donnemartin/system-design-primer) for design study and interview examples, and [Every Programmer Should Know](https://github.com/mtdvio/every-programmer-should-know) for a broader foundations reading map. The example, estimates and acceptance cases are original.
+
+## Pick a diagram that answers one question
+
+| Question | Tool | First exercise |
+| --- | --- | --- |
+| Who uses the system, and what runs inside it? | [Structurizr DSL](https://docs.structurizr.com/dsl) | Define the organizer and report system once. Draw a context view for the organizer, then a container view with the API, worker, and database. Keep the model in version control rather than copying the same boxes into separate sources. |
+| What happens when the same upload arrives twice? | [PlantUML](https://plantuml.com/sequence-diagram) | Draw the organizer, API, database, and worker as participants. Show the first submission creating a job and the second reading its existing ID. Mark the two outcomes so the reviewer can follow the repeated request. |
+
+A structural diagram shows responsibilities; a sequence diagram shows order. Use both only if they answer different questions. Review the labels against the implementation, and keep examples free of private hostnames, credentials, and customer data.
