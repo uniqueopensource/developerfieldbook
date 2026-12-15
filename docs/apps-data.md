@@ -12,6 +12,12 @@
 | Cross-platform mobile | [Flutter](https://docs.flutter.dev/) or [React Native](https://reactnative.dev/docs/getting-started) | Platform-specific signing, accessibility and package support still apply. |
 | Desktop utility | [.NET Windows desktop](https://learn.microsoft.com/en-us/dotnet/desktop/), [Tauri](https://v2.tauri.app/start/) or [Electron](https://www.electronjs.org/docs/latest/) | Compare installer size, target OS, updates and stability on smaller screens. |
 
+## Exchange typed tables without relying on CSV inference
+
+[Apache Arrow IPC](https://arrow.apache.org/docs/python/ipc.html) can preserve an explicit table schema for a handoff between compatible programs. Use it when an intermediate file is losing types on import, not merely because it is newer than CSV.
+
+Try a fixture with identifier `0007` stored as text, one null quantity, and a timezone-aware timestamp. Write and read it with the consumers you support, then compare schema and values. If another team only has a spreadsheet, keep a separate CSV export and document its import types.
+
 ## A first data project that catches real errors
 
 Make two fake weekly stock CSVs. Read both, map SKU and Item Code to one ID field, treat IDs as text, reject duplicates, and show file and row on failures. Check totals on a clean batch and confirm a failing batch never overwrites the last good export. Compare row count and total before and after. Document how to run this on fake inputs, without a cloud service.
