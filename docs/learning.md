@@ -29,6 +29,10 @@ A recording is useful for orientation, but the written commands should remain co
 | Student plans | [GitHub Student Developer Pack](https://education.github.com/pack), [JetBrains for education](https://www.jetbrains.com/community/education/#students). A school email alone does not establish current enrollment or commercial rights. |
 | Applied ML | [scikit-learn tutorials](https://scikit-learn.org/stable/tutorial/index.html); hold back a test set, compare a simple baseline, then explain mistakes. |
 
+## Keep research citations attached to working notes
+
+[Zotero](https://www.zotero.org/support/). Add two official papers, check metadata against publisher records, then export a bibliography. Include persistent identifiers and review capitalization rather than trusting imports blindly.
+
 ## Make a small runnable lesson available to readers
 
 | Need | Tool | Small test |
