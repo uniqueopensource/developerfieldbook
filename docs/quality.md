@@ -26,6 +26,15 @@ Report tests you actually ran and label what remains unverified. A passing unit 
 - Follow the repository’s contribution policy, mention related issues, and do not duplicate an open PR. Use a clear title and include before/after behavior, test output, and known limits. Let the maintainer choose if and when the change should merge.
 
 
+## Check one mobile workflow on an emulator and a phone
+
+| Need | Tool | Small test |
+| --- | --- | --- |
+| Describe a mobile user journey as a readable flow | [Maestro](https://docs.maestro.dev/) | In a demo build, open one screen, select a predictable element, and assert the result after a reload. Choose labels or IDs that are stable across minor layout updates. |
+| Exercise a Flutter app as an integrated build | [Flutter integration tests](https://docs.flutter.dev/testing/integration-tests) | Test a form and its success state using a fake account, then spot-check the same flow on a physical phone. |
+
+Cover a permission denial and a slow transition as separate cases. Clear test state between runs and never rely on a production account.
+
 ## Tools for testing Windows installers and distribution
 
 | Need | Tool | First check |
