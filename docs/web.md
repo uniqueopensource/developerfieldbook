@@ -44,3 +44,7 @@ For a small React project, follow the [local setup](languages.md). For publicati
 | Review visual changes across states | [Chromatic](https://www.chromatic.com/pricing) | Compare a small Storybook baseline at two viewport sizes. Check hosted snapshot quotas and do not upload private screenshots without approval. |
 
 A useful start is one form: validate markup, test its normal and error states, and verify focus returns to the right element. Add visual snapshots for stable states only, so dynamic content does not create noisy diffs.
+
+## Test a GraphQL response before building a client
+
+[Strawberry](https://strawberry.rocks/docs). Create a small schema over synthetic data and request a valid field, an unknown field, and a nullable field. Confirm client-visible errors contain no private implementation details.
