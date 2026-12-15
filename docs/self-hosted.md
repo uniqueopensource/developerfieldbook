@@ -26,6 +26,10 @@ Self-hosting gives you control of the server and data. It also makes you respons
 | Local AI UI | [Open WebUI](https://docs.openwebui.com/) with [Ollama](https://ollama.com/) | Check project and model licenses, memory and where requests go. Avoid exposing your endpoint publicly. |
 | Search and indexing | [Meilisearch](https://www.meilisearch.com/docs), [Typesense](https://typesense.org/docs/) | Measure index storage and decide how to rebuild if a drive fails. |
 
+## Validate an app configuration before startup
+
+[CUE](https://cuelang.org/docs/). Define an integer port and a required service name, then test acceptable and invalid fixtures. Run validation before deploying; schema checks do not prove the service is reachable.
+
 ## Starter project: a private team wiki
 
 1. Pick a supported install method from the chosen project’s official docs. Record the version and platform; use a private lab and made-up content.
