@@ -4,6 +4,15 @@
 
 Use this page when the Toolkit’s shortlist is too small. Every reference below opens the upstream project, where you can see its latest additions, licenses, and rules. Inclusion is not an endorsement or a promise that a listing is maintained.
 
+## Publish technical notes without maintaining two manuscripts
+
+| Need | Tool | Small test |
+| --- | --- | --- |
+| Convert an existing Markdown document to another format | [Pandoc](https://pandoc.org/MANUAL.html) | Convert a note with a table, image and citation. Inspect the output and verify that captions, links, and citations survived. |
+| Combine analysis, figures and narrative | [Quarto](https://quarto.org/docs/get-started/) | Render a small report with one chart from synthetic data. Build from a fresh checkout and document which packages and rendering dependencies were needed. |
+
+Keep the editable source. Review the generated file separately, and strip any private dataset, author metadata, or local paths that should not be published.
+
 ## The four reference projects
 
 | Reference | Best for | Toolkit companion | What stays upstream |
