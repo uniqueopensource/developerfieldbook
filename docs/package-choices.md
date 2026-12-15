@@ -21,3 +21,20 @@ Use this after [language setup](languages.md) when you are deciding whether to a
 5. Write one reason you chose it and one condition that would make you switch. Example: “Use csv for single-file validation; reconsider when we need joins across many files.”
 
 Explore more: [Awesome Python](https://github.com/vinta/awesome-python) covers package categories such as data, media and tooling; [Awesome Node.js](https://github.com/sindresorhus/awesome-nodejs) adds ecosystem categories such as streams, logging and profiling. This is an original decision guide, not a copy or endorsement of the complete catalogs.
+
+
+## More packages, by job
+
+These fill gaps in the short comparison above. Try them on a small project before adding both alternatives to one stack. Local use has no hosted plan fee for these packages; check their licenses and the terms of any connected service separately.
+
+| Job | Python option | Node.js option | First check before adopting |
+| --- | --- | --- | --- |
+| Build a command-line experience | [Typer](https://typer.tiangolo.com/) for commands based on type hints; [Rich](https://rich.readthedocs.io/) for readable terminal output. | Use the CLI tools in the table above. | Try help output, one invalid option, and plain output redirected to a file. |
+| Add lint and format checks | [Ruff](https://docs.astral.sh/ruff/) for linting and formatting. | [ESLint](https://eslint.org/docs/latest/) for rules; [Prettier](https://prettier.io/docs/) for formatting. | Pin versions, document one check command, and run it without changing files in CI. |
+| Work with large tabular data or ordered records | [Polars](https://docs.pola.rs/) for typed, expression-based data processing. | [Node streams](https://nodejs.org/api/stream.html) and [csv-parse](https://csv.js.org/parse/) for reading a stream of CSV data. | Test malformed rows, numeric precision and memory usage. Preserve identifier strings with leading zeros. |
+| Make server logs useful | [structlog](https://www.structlog.org/) for structured event fields. | [Pino](https://github.com/pinojs/pino) for JSON logging. | Verify request identifiers survive errors and private payloads never appear in logs. |
+| Add typing or run typed source | [mypy](https://mypy.readthedocs.io/) checks Python types without running the app. | [tsx](https://tsx.is/) runs TypeScript during development; keep a separate type check. | Start with one module, then check that CI can catch a real type mismatch. |
+| Access a database with typed building blocks | [SQLAlchemy](https://docs.sqlalchemy.org/) for mapping and queries. | [Drizzle ORM](https://orm.drizzle.team/docs/overview) for TypeScript SQL access. | Inspect generated SQL, rehearse migrations on a disposable database and test rollback. |
+| Test real-looking edge cases | [Hypothesis](https://hypothesis.readthedocs.io/) for generated test inputs. | [fast-check](https://fast-check.dev/) for generated inputs in JavaScript or TypeScript. | Start with a simple property, such as preserving the same IDs after a round trip. |
+
+If a built-in feature already meets the requirement, keep it. This table is for choosing a candidate, not a benchmark ranking.
