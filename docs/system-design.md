@@ -37,6 +37,15 @@ Three workers would nominally process 1.5 reports/sec. Measure before relying on
 | HTTP and retries | Queue work and return 202 with a status URL. Keep GET read-only. A response can be lost after the server accepts work; check [HTTP semantics](https://www.rfc-editor.org/rfc/rfc9110.html#section-9.2.2) and [bounded retries](https://aws.amazon.com/builders-library/timeouts-retries-and-backoff-with-jitter/). |
 | Measurement | Record error rate, oldest queued job age, saturation and completion p95. An upload response can be fast while reports are late. See [Google’s monitoring guide](https://sre.google/sre-book/monitoring-distributed-systems/). |
 
+## Choose a message broker for a job that must finish
+
+| When you need... | Tool | Small test |
+| --- | --- | --- |
+| A worker queue with explicit acknowledgments | [RabbitMQ](https://www.rabbitmq.com/tutorials/tutorial-two-python) | Start two workers on a disposable queue. Stop one before it acknowledges a job, then verify the other receives it and only one final output exists. |
+| Persisted messages with replay on NATS | [NATS JetStream](https://docs.nats.io/concepts/jetstream) | Publish three synthetic events and create a new consumer. Check the replay policy returns the events you expect before setting retention. |
+
+Plan for duplicate deliveries in both exercises. Track an application job ID and check that repeating one job does not replace a valid result.
+
 ## Prove the promise locally
 
 - Send two identical submissions at once with one key. Both return the same ID and only one job exists.
