@@ -2,6 +2,15 @@
 
 [Fieldbook home](../README.md) · [All guides](README.md)
 
+## Measure your own staging service under expected load
+
+| Need | Tool | Small test |
+| --- | --- | --- |
+| Put latency and error thresholds in a scripted check | [Grafana k6](https://grafana.com/docs/k6/latest/) | Try one read-only workflow on your own staging service, with a small fixed load, and confirm a deliberately strict threshold fails. |
+| Define user workflows in Python | [Locust](https://docs.locust.io/en/stable/what-is-locust.html) | Model a browsing session with pauses, then compare successful request rate and p95 latency before and after one service change. |
+
+Keep the exercise bounded, use synthetic data and a staging address you control, and stop on rising errors. Local tools don't imply a subscription; hosted execution and capacity are separate decisions.
+
 ## Test the behavior users depend on
 
 | Layer | What to prove | Tools |
