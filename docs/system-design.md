@@ -15,6 +15,10 @@ Start with one API, a database, and a worker in the same codebase. Keep metadata
 
 Use synthetic payloads and bind the mock for local use. Keep a separate integration check against the real service: a stub proves how the client handles the responses you supplied, not what the service actually returns.
 
+## Check whether parallel Python work is actually faster
+
+[Ray](https://www.ray.io/). Run an independent synthetic batch both serially and locally through a worker pool. Include setup time and memory use; a distributed framework is not automatically faster for small jobs.
+
 ## Estimate before building
 
 These are exercise assumptions, not benchmark results. MB and GB use decimal units.
