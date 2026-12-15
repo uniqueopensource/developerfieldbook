@@ -19,3 +19,12 @@ Make two fake weekly stock CSVs. Read both, map SKU and Item Code to one ID fiel
 ## A first app that survives install and update
 
 Start with one flow: select a file, inspect results, then save a copy. Test cancel, an unreadable file, large text scale, a small window, and offline behavior. Report permission requirements in plain language. On mobile, test rotation/background-and-return and an older supported device. On desktop, try a fresh install and an update without overwriting user settings. Follow the [store release checklist](deployment.md#desktop-and-mobile-releases).
+
+## Rehearse schema changes before using a shared database
+
+| Need | Tool | First check |
+| --- | --- | --- |
+| Version handwritten SQL changes with explicit verification | [Sqitch](https://sqitch.org/docs/manual/sqitch-verify/) | On a disposable database, deploy a change adding a table, then verify that the expected columns exist. The verification script must assert what matters; a completed deploy alone is not enough. |
+| Flag dangerous operations before they reach the deployment step | [Atlas migration lint](https://atlasgo.io/versioned/lint) | Use an isolated development database matching the target dialect. Try a proposed column drop on a toy schema and inspect the lint report. Check database and plan support for the analyzers you need. |
+
+Use synthetic rows to rehearse a backup restore and an application rollback. A rollback script can recreate a dropped column, but it cannot recover the original values unless they were preserved.
