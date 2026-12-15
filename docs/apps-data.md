@@ -22,6 +22,10 @@
 
 Try a fixture with identifier `0007` stored as text, one null quantity, and a timezone-aware timestamp. Write and read it with the consumers you support, then compare schema and values. If another team only has a spreadsheet, keep a separate CSV export and document its import types.
 
+## Build a data report from a synthetic dataset
+
+[Observable Framework](https://observablehq.github.io/framework/). Create one chart with a small fixture, build the static output, and open the result without the dev server. Inspect the published files to ensure all embedded data is intentionally public.
+
 ## A first data project that catches real errors
 
 Make two fake weekly stock CSVs. Read both, map SKU and Item Code to one ID field, treat IDs as text, reject duplicates, and show file and row on failures. Check totals on a clean batch and confirm a failing batch never overwrites the last good export. Compare row count and total before and after. Document how to run this on fake inputs, without a cloud service.
