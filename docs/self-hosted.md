@@ -34,3 +34,7 @@ Self-hosting gives you control of the server and data. It also makes you respons
 4. Keep an update checklist and a rollback note. Estimate compute, storage, off-machine backups, and time before moving real data.
 
 Free software does not mean free infrastructure. Check the exact edition and license for each project, especially if you plan to resell hosting or rebrand the service. For categories beyond these picks, see the complete [Awesome Selfhosted GitHub index](https://github.com/awesome-selfhosted/awesome-selfhosted) and its [browsable catalog](https://awesome-selfhosted.net/). These notes are independently written; the upstream catalog stays the source for its complete inventory.
+
+## Test an automation with harmless inputs first
+
+[Activepieces](https://www.activepieces.com/docs). Build a local sample that takes a synthetic record and formats a result. Turn off any real delivery actions until you can see which branch runs and how inputs are stored.
