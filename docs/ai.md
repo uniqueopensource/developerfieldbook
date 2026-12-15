@@ -28,6 +28,10 @@ Snapshot: 15 December 2026. USD per **one million text input / output tokens**; 
 
 At $0.25/$1.50, 10,000 input + 2,000 output tokens cost $0.0055 before extras. Track retries; do not infer actual spend from the prompt length alone. For other providers such as [MiniMax](https://platform.minimax.io/), [Kimi](https://platform.moonshot.ai/) and [Z.ai](https://docs.z.ai/), verify whether the rate is a plan, a credit pack or per-token billing. Taxes and availability vary by region.
 
+## Keep experiment configurations reproducible
+
+[Hydra](https://hydra.cc/docs/intro/). Create two configurations that differ by one named setting, then save each resolved configuration next to its synthetic result. Confirm that command-line overrides don't silently change the input file or output path.
+
 ## Run a fair evaluation
 
 1. Start with a small CSV-summary repo and synthetic data. Save a working baseline.
