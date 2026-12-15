@@ -26,6 +26,10 @@ Pick one role and build a small project rather than collecting badges for every 
 
 Use the smallest physical-device test that exercises the feature you cannot fake on a desktop.
 
+## Sketch the handoff between two services
+
+[Excalidraw](https://github.com/excalidraw/excalidraw). Sketch an API, worker and database before picking infrastructure. Label each arrow with what crosses the boundary, then export an editable copy so someone else can change it without redrawing.
+
 ## One useful milestone per week
 
 1. **Setup:** Pin your runtime and commit a working hello-world version. Start with the [language setup guide](languages.md).
