@@ -2,6 +2,10 @@
 
 [Fieldbook home](../README.md) · [All guides](README.md)
 
+## Run the same build steps locally and in CI
+
+[Dagger](https://docs.dagger.io/). Encode one build and one test as repeatable pipeline functions. Compare the artifacts from a clean local run with those from CI, and verify a failing test propagates a nonzero result. Check engine access and caching assumptions separately.
+
 ## Set up a clean workstation
 
 1. Install [Git](https://git-scm.com/downloads) and an editor: [VS Code](https://code.visualstudio.com/docs/setup/setup-overview) is a good default; [Neovim](https://neovim.io/doc/) is a keyboard-first alternative. Paid [JetBrains](https://www.jetbrains.com/store/) IDEs make sense when language-specific refactoring saves time.
