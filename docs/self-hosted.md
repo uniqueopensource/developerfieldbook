@@ -4,6 +4,10 @@
 
 Self-hosting gives you control of the server and data. It also makes you responsible for updates, storage, backups, privacy, and recovery. Start on a private development machine or LAN. Use a managed product when nobody will own those chores.
 
+## Keep Kubernetes environment differences small
+
+[Kustomize](https://kubectl.docs.kubernetes.io/guides/introduction/kustomize/). Build a base and a staging overlay that differ only in replicas and resource limits. Inspect the rendered manifests to confirm an overlay isn't accidentally changing selectors or replacing unrelated lists.
+
 ## Pick one service to start
 
 | Need | Try | What to evaluate first |
