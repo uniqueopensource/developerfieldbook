@@ -19,3 +19,10 @@ We welcome new tools, corrections and practical examples. One focused pull reque
 | Example tool | One specific job | Windows, web, etc. | State the real terms | Link to official docs | YYYY-MM-DD |
 
 Third-party products and assets retain their own terms. Never paste credentials, proprietary source, or private data into an example or issue.
+
+
+## Duplicate-link check
+
+PR CI reports newly increased duplicate external Markdown links within an individual file. It ignores tracking parameters, but it keeps different anchors and functional query values distinct. Reusing a reference in another guide is fine. Existing repeats do not fail a PR unless their count increases. Fenced examples, inline code, images, and relative links are excluded. The check does not open URLs or verify external sites.
+
+Run the checker tests with Node.js 24: `node --test scripts/check-duplicate-links.test.mjs`.
