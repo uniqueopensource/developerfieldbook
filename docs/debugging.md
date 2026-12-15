@@ -26,6 +26,10 @@ Capture affected versions and environments, first known failure and last known g
 | A Kubernetes workload restarts | Read [pod events and container logs](https://kubernetes.io/docs/tasks/debug/debug-application/debug-running-pod/) in your namespace before deleting anything. | Separate startup, probes, out-of-memory, and image availability. |
 | A release is slower | Compare equal traffic windows and representative [OpenTelemetry traces](https://opentelemetry.io/docs/concepts/signals/) for the same endpoint. | Identify the first slow component; track latency, volume and errors together. |
 
+## Inspect media metadata before exporting
+
+[MediaInfo](https://mediaarea.net/en/MediaInfo). Use two sample files with the same extension but different codecs. Compare streams, dimensions, and audio tracks before selecting export settings; verify playback on the target device separately.
+
 ## Verify one fix at a time
 
 1. Recreate the normal failure in staging with synthetic data. If it only occurs in production, say so and use the approved change path.
