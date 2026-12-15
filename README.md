@@ -1,4 +1,6 @@
-# Developer Fieldbook 2027
+# Developer Toolkit A–Z
+
+![UniqueOSS Developer Toolkit A–Z: languages, web, mobile, games, AI tools, testing and deployment](assets/toolkit-banner.svg)
 
 **[Open the full handbook →](docs/README.md)**
 
@@ -13,7 +15,7 @@
 
 **A practical guide to building software, games, and AI projects.** Pick a project, choose a stack you can afford, and find the official docs without sorting through a directory of ads.
 
-Maintained by [UniqueOSS](https://uniqueoss.com/) · Started by [Kamana Phanindra Reddy](https://github.com/KPhanindraReddy) · Pricing snapshot: **15 December 2026**
+Maintained by [UniqueOSS](https://uniqueoss.com/) · Pricing snapshot: **15 December 2026**
 
 [Start here](#start-here) · [Languages and frameworks](#languages-and-frameworks) · [Everyday tools](#everyday-tools) · [Build without much code](#build-without-much-code) · [Games and creative work](#games-and-creative-work) · [Cloud and deployment](#cloud-and-deployment) · [AI plans and prices](#ai-plans-and-prices) · [Learning and first projects](#learning-and-first-projects)
 
