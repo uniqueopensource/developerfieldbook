@@ -11,6 +11,15 @@
 | Other regions | [Alibaba Cloud](https://www.alibabacloud.com/pricing), [Tencent Cloud](https://www.tencentcloud.com/pricing), [OVHcloud](https://www.ovhcloud.com/en/), [Hetzner](https://www.hetzner.com/cloud/) | Check residency, egress, identity, taxes, local support and payment acceptance. |
 | Build and test automation | [GitHub Actions billing](https://docs.github.com/en/billing/managing-billing-for-your-products/managing-billing-for-github-actions/about-billing-for-github-actions), [GitLab CI](https://docs.gitlab.com/ci/), [Woodpecker](https://woodpecker-ci.org/docs/intro) | Runner OS, public/private usage, artifacts, and who maintains self-hosted runners. |
 
+## Measure a page before and after a change
+
+| Need | Tool | Small test |
+| --- | --- | --- |
+| Run repeatable browser tests on your own infrastructure | [Sitespeed.io](https://www.sitespeed.io/documentation/sitespeed.io/) | Run several cold-cache trials against your own staging page. Keep browser, device, network and route fixed when comparing a smaller hero image. |
+| Track page performance over time | [SpeedCurve](https://support.speedcurve.com/docs/welcome) | Set a budget for a key page and confirm a known heavier staging build produces a signal. Check the paid plan and measurement limits before depending on it. |
+
+Use the median across repeated runs. Treat a synthetic run as a controlled comparison, not as a substitute for data from real users.
+
 ## First deploy: checklist
 
 1. Build locally; for the Vite starter, run npm run build and npm run preview. On the host use the correct install command, Node version, build command, and dist output folder. For a static portfolio without a builder, publish the folder that actually contains index.html.
