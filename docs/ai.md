@@ -35,6 +35,10 @@ At $0.25/$1.50, 10,000 input + 2,000 output tokens cost $0.0055 before extras. T
 3. For a local option, install Ollama or LM Studio, download a supported model, then verify the client points to the local runtime instead of a hosted API. For cloud usage, use a separate project/key and set a budget limit where available; alerts are not always caps.
 4. Run tests yourself. Record tests passed, unrelated files touched, time including review, model/version, and billed cost. Try three runs from the same baseline and report passes out of attempts.
 
+## Version training data separately from code
+
+[DVC](https://doc.dvc.org/start). Use a tiny synthetic dataset with two versions. Restore the earlier data revision with its matching code and compare hashes. Check remote storage access and do not upload private datasets for the exercise.
+
 ## AI media and machine learning
 
 [PyTorch](https://pytorch.org/tutorials/), [scikit-learn](https://scikit-learn.org/stable/), and [Hugging Face](https://huggingface.co/docs) cover training, evaluation, and models. For media, compare local [ComfyUI](https://docs.comfy.org/) with hosted [Adobe Firefly](https://www.adobe.com/products/firefly/plans.html), [Runway](https://runwayml.com/pricing), or [ElevenLabs](https://elevenlabs.io/pricing). Check credit renewal, output rights, consent for voices/likenesses, and rights to input media before making a public release.
