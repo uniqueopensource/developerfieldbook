@@ -21,6 +21,15 @@ Make two fake weekly stock CSVs. Read both, map SKU and Item Code to one ID fiel
 Start with one flow: select a file, inspect results, then save a copy. Test cancel, an unreadable file, large text scale, a small window, and offline behavior. Report permission requirements in plain language. On mobile, test rotation/background-and-return and an older supported device. On desktop, try a fresh install and an update without overwriting user settings. Follow the [store release checklist](deployment.md#desktop-and-mobile-releases).
 
 
+## Choose a chart tool you can share with another developer
+
+| Need | Tool | Small test |
+| --- | --- | --- |
+| A declarative chart specification that another app can render | [Vega-Lite](https://vega.github.io/vega-lite/) | Make a JSON bar-chart spec for monthly counts with one missing value. Check missing and zero values are presented differently. |
+| Build a chart inside a JavaScript notebook or page | [Observable Plot](https://observablehq.github.io/plot/) | Chart the same fixture with axis units and a readable measure label, then resize the output to see whether labels overlap. |
+
+Before adding animation, make the chart understandable in a static screenshot and provide a table or summary for readers who cannot interact with it.
+
 ## Data quality and publishing tools
 
 | Need | Tool | First useful check |
