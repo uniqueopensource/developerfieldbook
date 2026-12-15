@@ -36,6 +36,15 @@ Start with one flow: select a file, inspect results, then save a copy. Test canc
 
 Before adding animation, make the chart understandable in a static screenshot and provide a table or summary for readers who cannot interact with it.
 
+## Catch coordinate and data problems before publishing a map
+
+| Need | Tool | First check |
+| --- | --- | --- |
+| Inspect or convert geographic data through a repeatable command | [GDAL](https://gdal.org/en/stable/) | Convert a tiny public test layer into a supported output format, then compare feature count and coordinate reference metadata. |
+| Examine map layers and rows visually | [QGIS](https://docs.qgis.org/latest/en/docs/user_manual/) | Overlay two public layers and verify a known landmark lines up. Check both the stored and display projections before editing geometry. |
+
+Use synthetic or public coordinates for practice. Comparing points without a consistent reference system can produce an apparently plausible but wrong map.
+
 ## Data quality and publishing tools
 
 | Need | Tool | First useful check |
