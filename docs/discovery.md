@@ -17,6 +17,10 @@ Use this page when the Toolkit’s shortlist is too small. Every reference below
 
 Keep the editable source. Review the generated file separately, and strip any private dataset, author metadata, or local paths that should not be published.
 
+## Reuse source for HTML and print documentation
+
+[Asciidoctor](https://asciidoctor.org/docs/). Convert one sample guide with a callout, code block, and cross-reference. Check output links and code wrapping; PDF needs a suitable converter rather than the HTML renderer.
+
 ## The four reference projects
 
 | Reference | Best for | Toolkit companion | What stays upstream |
