@@ -44,6 +44,15 @@ Report tests you actually ran and label what remains unverified. A passing unit 
 
 Cover a permission denial and a slow transition as separate cases. Clear test state between runs and never rely on a production account.
 
+## Check the same JSON fixture in two runtimes
+
+| Need | Tool | First check |
+| --- | --- | --- |
+| Validate incoming objects in a JavaScript application | [Ajv](https://ajv.js.org/guide/getting-started.html) | Set the schema dialect explicitly and submit one valid fixture, one missing a required field, and one with the wrong type. |
+| Validate the same schema in a Python tool | [python-jsonschema](https://python-jsonschema.readthedocs.io/en/stable/) | Use the same fixtures and verify both validators agree on acceptance. Print field paths, not entire payloads, in validation errors. |
+
+Keep the schema with the application and version it. Schema validation checks shape, not whether the underlying business data is correct.
+
 ## Tools for testing Windows installers and distribution
 
 | Need | Tool | First check |
