@@ -2,6 +2,15 @@
 
 [Fieldbook home](../README.md) · [All guides](README.md)
 
+## Localize one user-facing workflow
+
+| Need | Tool | Small test |
+| --- | --- | --- |
+| Pick messages at runtime in a JavaScript app | [i18next](https://www.i18next.com/overview/getting-started) | Add one message for zero, one, and many results. Confirm all three display correctly in two locales, including the fallback when one translation is missing. |
+| Review and track translations across a project | [Weblate](https://docs.weblate.org/en/latest/) | Connect a test repository and change one source message. Check that a translator can review the change without editing application code. Account for hosting and maintenance if self-hosting. |
+
+Do not build sentences by joining translated fragments. Check a long label at a narrow width and show the fallback behavior in the pull request.
+
 ## Pick the smallest stack
 
 | Need | Start with | Limits to check |
