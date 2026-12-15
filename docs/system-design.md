@@ -6,6 +6,10 @@ Design a campus club reporting service. An organizer uploads a CSV, gets a repor
 
 Start with one API, a database, and a worker in the same codebase. Keep metadata and job state in the database and keep sample CSVs and reports on disk. Add infrastructure when a measured constraint justifies it.
 
+## Keep architecture diagrams diffable
+
+[D2](https://d2lang.com/tour/intro/). Draw a small request flow, then rename one component and review the source diff. Store editable source alongside exports and verify labels agree with the architecture docs.
+
 ## Test the UI before a dependency is ready
 
 | Need | Tool | Small test |
