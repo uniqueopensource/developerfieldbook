@@ -42,6 +42,15 @@ Compare [Microsoft Store](https://learn.microsoft.com/en-us/windows/apps/publish
 
 Never put API keys, user data, or complete request bodies in span attributes. A slow span is a clue; compare multiple requests before choosing a fix.
 
+## Try the Linux package on a fresh desktop
+
+| Need | Start with | First check |
+| --- | --- | --- |
+| Submit a desktop app to a shared catalog | [Flathub submission guide](https://docs.flathub.org/docs/for-app-authors/submission) | Build and install locally first, then try opening and saving a sample file with the permissions in your manifest. |
+| Share a standalone file outside a catalog | [AppImage packaging guide](https://docs.appimage.org/packaging-guide/) | Run the artifact on the oldest supported distribution in a disposable VM. Verify startup, fonts, icons, and whether any host component is needed. |
+
+Write down your supported architectures and how updates reach users. A file that starts on your build machine has not passed an installation check.
+
 ## Tools for a repeatable software release
 
 | Job | Tool | First check |
