@@ -20,6 +20,15 @@
 | Student plans | [GitHub Student Developer Pack](https://education.github.com/pack), [JetBrains for education](https://www.jetbrains.com/community/education/#students). A school email alone does not establish current enrollment or commercial rights. |
 | Applied ML | [scikit-learn tutorials](https://scikit-learn.org/stable/tutorial/index.html); hold back a test set, compare a simple baseline, then explain mistakes. |
 
+## Make a small runnable lesson available to readers
+
+| Need | Tool | Small test |
+| --- | --- | --- |
+| Publish a notebook as an interactive app | [Voilà](https://voila.readthedocs.io/en/stable/) | Turn a synthetic CSV summary into a simple widget. Verify a fresh reader can run the interaction without editing notebook cells. |
+| Build a book from text and notebook chapters | [Jupyter Book](https://jupyterbook.org/) | Render one explanatory chapter and one sample notebook. Open the published preview and check links, rendered output, and the displayed data. |
+
+Keep credentials and real customer files out of the lesson and published output. Document what readers can run themselves even if the hosted demo is offline.
+
 ## Portfolio projects that show useful skills
 
 - **CSV quality checker:** reject a missing column, preserve leading zeros in identifiers, report the exact row, and keep the last working export. Include demo files and expected output.
