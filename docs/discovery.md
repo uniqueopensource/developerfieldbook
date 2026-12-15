@@ -34,6 +34,15 @@ Keep the editable source. Review the generated file separately, and strip any pr
 | System design | [System Design Primer](https://github.com/donnemartin/system-design-primer) and [testing guide](quality.md) | Use one design to explain capacity, failure modes and the simplest useful deployment. |
 | AI and coding assistants | [Awesome DevTools](https://github.com/devtoolsd/awesome-devtools), [AI plans and pricing](ai.md) | Compare the same small task, including human review and actual cost. |
 
+## Check what makes a guide hard to use
+
+| Need | Tool | First check |
+| --- | --- | --- |
+| Find broken or changed links | [Lychee](https://lychee.cli.rs/) | Scan a small fixture with one broken local link. For external links, isolate timeouts or rate limits before calling a page permanently broken. |
+| Keep Markdown structure consistent | [markdownlint](https://github.com/DavidAnson/markdownlint) | Add rules for chosen heading and list conventions. Run on one draft, then review the diff before changing older files. |
+
+These checks complement duplicate-link detection: a unique link can still be broken, and a clean style check cannot validate the advice.
+
 ## How to judge a new entry
 
 1. Open the official docs, not just a directory listing, and check the project still has a supported path to install or use it.
