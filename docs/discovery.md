@@ -4,6 +4,10 @@
 
 Use this page when the Toolkit’s shortlist is too small. Every reference below opens the upstream project, where you can see its latest additions, licenses, and rules. Inclusion is not an endorsement or a promise that a listing is maintained.
 
+## Publish guides across repository versions
+
+[Antora](https://docs.antora.org/antora/latest/). Build docs from two sample repository versions. Verify a cross-link resolves to the selected version and that the old guide remains available after publishing the new one.
+
 ## Publish technical notes without maintaining two manuscripts
 
 | Need | Tool | Small test |
