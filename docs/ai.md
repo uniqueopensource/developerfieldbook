@@ -13,6 +13,10 @@ Choose by job: use chat to learn, an editor assistant for short completions, an 
 | Aider, Cline, OpenCode | Open-source clients | Hosted model usage may be billed. [Aider with Ollama](https://aider.chat/docs/llms/ollama.html), [Cline](https://github.com/cline/cline), [OpenCode](https://opencode.ai/docs/console/models). |
 | Ollama and LM Studio | Local runtime options | You supply hardware and electricity; confirm model license. [Ollama](https://ollama.com/), [LM Studio pricing](https://lmstudio.ai/pricing). |
 
+## Publish a focused model demo before building a full app
+
+[Gradio](https://github.com/gradio-app/gradio). Start with a local interface backed by a harmless text transformation. Use synthetic examples to check blank input and failures, and confirm the app is not publicly shared unless you explicitly intend it.
+
 ## Hosted API examples: US, China and Europe
 
 Snapshot: 15 December 2026. USD per **one million text input / output tokens**; not a subscription. Extra charges can include caching, web search, reasoning, larger context or media.
