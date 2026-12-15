@@ -2,6 +2,10 @@
 
 [Fieldbook home](../README.md) · [All guides](README.md)
 
+## Check native-style desktop widgets in Go
+
+[Fyne](https://fyne.io/). Make a form with one field, a Save button, and a validation message. Test keyboard focus and resizing before deciding to use the toolkit, and check platform graphics requirements before packaging.
+
 ## Localize one user-facing workflow
 
 | Need | Tool | Small test |
