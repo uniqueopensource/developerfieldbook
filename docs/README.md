@@ -6,6 +6,8 @@
 
 Pick a small project and follow the path from setup to release. Each guide includes practical steps and official sources instead of just tool names.
 
+Want to run something now? Start with the [Python CSV checker](../examples/csv-checker/README.md).
+
 
 | Chapter | What you can do with it |
 | --- | --- |

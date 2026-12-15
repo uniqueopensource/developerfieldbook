@@ -19,6 +19,8 @@ An open-source developer toolkit and programming roadmap for students and softwa
 
 If the Toolkit helps you find a tool or finish a project, star it so you can find it again.
 
+**Try a runnable starter:** [Build a Python CSV checker](examples/csv-checker/README.md). Run it on clean and broken sample files, then try the tests.
+
 ## Contents
 
 - [Start here](#start-here)
