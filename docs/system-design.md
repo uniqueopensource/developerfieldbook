@@ -6,6 +6,10 @@ Design a campus club reporting service. An organizer uploads a CSV, gets a repor
 
 Start with one API, a database, and a worker in the same codebase. Keep metadata and job state in the database and keep sample CSVs and reports on disk. Add infrastructure when a measured constraint justifies it.
 
+## Keep architecture diagrams diffable
+
+[D2](https://d2lang.com/tour/intro/). Draw a small request flow, then rename one component and review the source diff. Store editable source alongside exports and verify labels agree with the architecture docs.
+
 ## Test the UI before a dependency is ready
 
 | Need | Tool | Small test |
@@ -14,6 +18,10 @@ Start with one API, a database, and a worker in the same codebase. Keep metadata
 | Design sample endpoints in a desktop interface | [Mockoon](https://mockoon.com/docs/latest/about/) | Create a report endpoint in a sample environment. Export the definition and ask another developer to run the same fixture. |
 
 Use synthetic payloads and bind the mock for local use. Keep a separate integration check against the real service: a stub proves how the client handles the responses you supplied, not what the service actually returns.
+
+## Check whether parallel Python work is actually faster
+
+[Ray](https://www.ray.io/). Run an independent synthetic batch both serially and locally through a worker pool. Include setup time and memory use; a distributed framework is not automatically faster for small jobs.
 
 ## Estimate before building
 
@@ -54,6 +62,17 @@ Plan for duplicate deliveries in both exercises. Track an application job ID and
 - Feed one synthetic job per second for ten minutes. Compare one worker with three, record queue age and completion p95, and explain the next bottleneck.
 
 Upstream references: [System Design Primer](https://github.com/donnemartin/system-design-primer) for design study and interview examples, and [Every Programmer Should Know](https://github.com/mtdvio/every-programmer-should-know) for a broader foundations reading map. The example, estimates and acceptance cases are original.
+
+## Test a message schema with two client versions
+
+[Protocol Buffers](https://protobuf.dev/getting-started/csharptutorial/) gives teams a shared schema and generated bindings. Use [Buf breaking checks](https://buf.build/docs/breaking/) to compare a proposed schema with a pinned baseline before updating those bindings.
+
+| Mini exercise | Expected result |
+| --- | --- |
+| Read a message with an added optional field using the old client | Existing fields still read as expected. |
+| Propose reusing the field number of a removed field | The compatibility check flags the proposed change under the selected rule set. |
+
+Use both the static check and an old/new client fixture. A successful parse does not guarantee that a changed field still means the same thing to the consumer.
 
 ## Pick a diagram that answers one question
 
