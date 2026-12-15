@@ -45,6 +45,10 @@ Keep secrets out of examples and protect access credentials. Test rollback on th
 Compare [Microsoft Store](https://learn.microsoft.com/en-us/windows/apps/publish/), [Google Play Console](https://support.google.com/googleplay/android-developer/answer/6112435) and [Apple Developer](https://developer.apple.com/programs/). SDK cost, account fee, testing rules, signing and review are separate. Test a fresh install and an update, verify privacy claims against actual behavior, and use screenshots of your own released app.
 
 
+## Generate separate staging and local manifests
+
+[Jsonnet](https://jsonnet.org/learning/tutorial.html). Generate two versions of one small manifest from shared settings and diff the rendered JSON. Check that an override changes only the intended fields.
+
 ## Find which step made an application request slow
 
 | Need | Tool | Small test |
