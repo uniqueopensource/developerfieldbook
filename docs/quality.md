@@ -24,3 +24,15 @@ Report tests you actually ran and label what remains unverified. A passing unit 
 - Record supported runtimes and commit lockfiles where appropriate. Read the upstream release notes before major upgrades and confirm licenses for dependencies and assets.
 - Keep secrets out of source, screenshots and logs. Use separate dev/test accounts and [minimal workflow token permissions](https://docs.github.com/en/actions/security-for-github-actions/security-guides/automatic-token-authentication). Follow [OWASP’s Cheat Sheet Series](https://cheatsheetseries.owasp.org/) and [OpenSSF Scorecard](https://scorecard.dev/) for defensive project hygiene.
 - Follow the repository’s contribution policy, mention related issues, and do not duplicate an open PR. Use a clear title and include before/after behavior, test output, and known limits. Let the maintainer choose if and when the change should merge.
+
+
+## Tools for testing Windows installers and distribution
+
+| Need | Tool | First check |
+| --- | --- | --- |
+| Create a standalone Windows setup executable | [Inno Setup](https://jrsoftware.org/inno-setup) | Review current licensing for your intended use. Test install, update and uninstall under a normal account on a clean VM. |
+| Build an MSI or installer bundle | [WiX Toolset](https://docs.firegiant.com/wix/) | Verify the upgrade path and whether package or support terms apply. Keep install logs from a clean VM so failures can be diagnosed. |
+| Package a compatible app as MSIX | [Microsoft MSIX Packaging Tool](https://learn.microsoft.com/en-us/windows/msix/packaging-tool/tool-overview) | Test files and settings paths after packaging. For local test installs, use an approved signing certificate; Store and organizational distribution have their own signing requirements. |
+| Prepare a WinGet manifest | [Windows Package Manager Manifest Creator](https://github.com/microsoft/winget-create) | Use the actual release installer URL, review package identifier and supported architecture, and verify the installer hash. Manifest generation is not approval or publication. |
+
+Use a snapshot of a clean VM. Test the previous release before installing the new one, verify user data survives the update, and check that uninstall leaves user data and unrelated settings alone.
