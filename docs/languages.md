@@ -58,3 +58,14 @@ Open the printed local URL, edit src/App.tsx, then run npm run build. Use Viteâ€
 | Lua and shell | [Lua manuals](https://www.lua.org/docs.html), [Bash manual](https://www.gnu.org/software/bash/manual/), [PowerShell](https://learn.microsoft.com/powershell/). |
 
 Before sharing, record runtime versions, install/run/test commands, expected output and one common setup error. Have someone run it from a fresh clone.
+
+
+## Notebook tools for repeatable analyses
+
+| Need | Tool | First check |
+| --- | --- | --- |
+| Review notebook code as ordinary text | [Jupytext](https://jupytext.readthedocs.io/en/latest/) | Pair one notebook with a text file and verify both versions stay in sync after an edit. Decide which representation the team treats as canonical. |
+| See cell changes in a notebook diff | [nbdime](https://nbdime.readthedocs.io/en/latest/) | Compare two versions of a synthetic notebook. Confirm the diff makes code, outputs and metadata easy to distinguish. |
+| Run the same notebook with different inputs | [Papermill](https://papermill.readthedocs.io/en/latest/) | Execute with two small input fixtures and use a different output path per run. Keep parameters, versions and output evidence with the report. |
+
+A notebook that ran yesterday can still rely on hidden state. Restart the kernel and run from the first cell. Use fabricated inputs when sharing examples, and inspect both notebook outputs and paired text before committing.
