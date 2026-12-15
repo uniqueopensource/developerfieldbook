@@ -77,6 +77,15 @@ Before sharing, record runtime versions, install/run/test commands, expected out
 
 Gradual typing will leave some values unchecked. Runtime validation is still necessary for user input and data read from external files.
 
+## Run a small WebAssembly module from a host application
+
+| Need | Runtime | First check |
+| --- | --- | --- |
+| Try a WebAssembly module with an independently installed runtime | [Wasmtime](https://docs.wasmtime.dev/) | Run a tiny module and compare its output and exit status to the equivalent native fixture. |
+| Embed a WebAssembly module from Go | [wazero](https://wazero.io/docs/) | Call one exported function from a Go test, then check that the host reports an error for a wrong argument or a missing export. |
+
+Check which WebAssembly and WASI versions the module expects. Give the module only the host capabilities the fixture needs; do not pass in unrelated device, file, or network access.
+
 ## Notebook tools for repeatable analyses
 
 | Need | Tool | First check |
