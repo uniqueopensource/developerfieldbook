@@ -11,6 +11,10 @@
 
 Do not build sentences by joining translated fragments. Check a long label at a narrow width and show the fallback behavior in the pull request.
 
+## Try fine-grained updates on a small UI
+
+[SolidJS](https://docs.solidjs.com/). Make a filtered list and an independent counter; verify changing one does not make the other's behavior stale. Inspect actual DOM updates and keyboard navigation rather than choosing the framework from a benchmark alone.
+
 ## Pick the smallest stack
 
 | Need | Start with | Limits to check |
