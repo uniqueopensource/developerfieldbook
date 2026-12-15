@@ -17,6 +17,10 @@ Use this when your own application will not start, a release is slower, or a bui
 
 First verify that both versions return the same results. A microbenchmark isolates one operation; confirm the real workflow separately before claiming the whole app got faster.
 
+## Measure which Python code allocates memory
+
+[Memray](https://github.com/bloomberg/memray). Profile a small local process against a synthetic file. Compare two versions using the same input and runtime, then rerun without profiling to confirm the end-to-end effect.
+
 ## Record the first useful evidence
 
 Capture affected versions and environments, first known failure and last known good time in UTC, exact symptom, release or commit ID, and a request/job ID if appropriate. Compare the code, runtime, dependencies, configuration, and infrastructure between the two runs. Redact credentials, private file names, and customer data before sharing logs.
