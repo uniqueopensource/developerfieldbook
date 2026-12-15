@@ -6,6 +6,15 @@ Design a campus club reporting service. An organizer uploads a CSV, gets a repor
 
 Start with one API, a database, and a worker in the same codebase. Keep metadata and job state in the database and keep sample CSVs and reports on disk. Add infrastructure when a measured constraint justifies it.
 
+## Test the UI before a dependency is ready
+
+| Need | Tool | Small test |
+| --- | --- | --- |
+| Match requests and return known HTTP fixtures | [WireMock](https://wiremock.org/docs/stubbing/) | Run a stub locally and return separate success and missing-report responses. Verify the client renders both outcomes. |
+| Design sample endpoints in a desktop interface | [Mockoon](https://mockoon.com/docs/latest/about/) | Create a report endpoint in a sample environment. Export the definition and ask another developer to run the same fixture. |
+
+Use synthetic payloads and bind the mock for local use. Keep a separate integration check against the real service: a stub proves how the client handles the responses you supplied, not what the service actually returns.
+
 ## Estimate before building
 
 These are exercise assumptions, not benchmark results. MB and GB use decimal units.
