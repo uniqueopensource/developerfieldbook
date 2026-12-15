@@ -24,6 +24,14 @@ Do not build sentences by joining translated fragments. Check a long label at a 
 | Workflow automation | [n8n](https://n8n.io/pricing/) | Check [self-hosting and commercial usage terms](https://docs.n8n.io/sustainable-use-license/); test on synthetic data before connecting accounts. |
 | Emails, icons and type | [React Email](https://react.email/docs/introduction), [Lucide](https://lucide.dev/guide/), [Google Fonts](https://fonts.google.com/) | Test real email clients; check each font or asset license; keep production mail out of test environments. |
 
+## Check one custom visual against a simple table
+
+| Need | Tool | First check |
+| --- | --- | --- |
+| Build a bespoke chart in the browser | [D3](https://d3js.org/) | Draw a slope chart from synthetic data, resize the viewport, and confirm that text and plotted points remain aligned. |
+
+Use a custom visual only when an existing chart doesn't answer the question. Keep a table or text summary, and make sure the distinction between series doesn't rely on color alone.
+
 ## Build and review a first page
 
 1. Sketch a single flow: a visitor lands on a campus events page, filters by day, opens an event and can go back. Define the loading, empty and error states before coding. Start with static sample data.
