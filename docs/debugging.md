@@ -25,3 +25,19 @@ Capture affected versions and environments, first known failure and last known g
 4. Record the symptom, last good release, useful evidence, fix or rollback, test results, and remaining follow-up. Add a test or alert that would catch a repeat.
 
 The diagnostic topics in [The Book of Secret Knowledge](https://github.com/trimstray/the-book-of-secret-knowledge) informed this original runbook. Follow the first-party docs above for tool usage. See the [release checks](quality.md) for the steps to take before an incident.
+
+
+## Optional tools for deeper debugging
+
+The runbook above starts with built-in logs and simple checks. Add a specialized tool only if it answers a specific question. Use a test machine or a host you operate, and keep diagnostic output private unless it is safe to share.
+
+| Question | Tool | What to collect | Cost or constraint |
+| --- | --- | --- | --- |
+| Which log event came first across local files? | [lnav](https://docs.lnav.org/en/latest/) | Open redacted copies of the relevant logs and narrow to the failure time before comparing events. | Open-source local viewer. Confirm it recognized the timestamps and time zone. |
+| Which Windows process owns this handle? | [Process Explorer](https://learn.microsoft.com/en-us/sysinternals/downloads/process-explorer) | Inspect only the relevant process and note the expected vs. observed path or owner. | Free Microsoft Sysinternals utility. Some process details require elevated access; use approved access only. |
+| Is a CLI change actually faster? | [Hyperfine](https://github.com/sharkdp/hyperfine) | Compare the same pinned command, input and warm-up settings; report the spread as well as the average. | Open-source benchmark tool. Local timing is not a guarantee about production. |
+| Where does my Python process spend time? | [py-spy](https://github.com/benfred/py-spy) | Profile your own reproducible workload in development and compare samples from before and after a change. | Open-source sampler. OS permissions may limit attaching; prefer a test process that you start. |
+| Which JavaScript functions use CPU during this task? | [Node’s built-in profiler](https://nodejs.org/en/learn/getting-started/profiling) | Profile the same input and runtime version twice before declaring a bottleneck. | No extra package needed; profiling alters timing, and profiles may contain environment details. |
+| Is the slowdown tied to resource pressure? | [btop](https://github.com/aristocratos/btop) | Compare CPU, memory, disk and process activity over the problem window. | Open-source monitor. A screenshot is a clue, not proof of a root cause. |
+
+Example: If a CSV export slows down, reproduce it on one synthetic file. Use a timing tool to establish the slowdown, then a profiler to locate the slow step. Run the timing again with profiling off after the change. Store the input size and tool versions so someone else can repeat the comparison.
