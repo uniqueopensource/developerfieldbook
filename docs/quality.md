@@ -44,6 +44,15 @@ Report tests you actually ran and label what remains unverified. A passing unit 
 
 Cover a permission denial and a slow transition as separate cases. Clear test state between runs and never rely on a production account.
 
+## Record what actually shipped
+
+| Need | Tool | First check |
+| --- | --- | --- |
+| Generate an inventory from a built artifact | [Syft](https://github.com/anchore/syft) | Scan a small artifact you own with known dependencies. Compare the generated inventory to what was packaged, not just what is declared in the source manifest. |
+| Share inventory using a documented interchange format | [CycloneDX tools](https://cyclonedx.org/tool-center/) | Confirm your inventory imports into the consumer that needs it. Check package identifiers and the version field on a known dependency. |
+
+An inventory helps people identify dependencies and their versions; it does not prove that an artifact is secure or that every bundled component was found.
+
 ## Tools for testing Windows installers and distribution
 
 | Need | Tool | First check |
