@@ -47,6 +47,15 @@ Preview at the game scale using nearest-neighbor rendering when appropriate, and
 
 Start with a playable [itch.io](https://itch.io/docs/creators/payments) demo. If you sell, account for seller-selected revenue share and payment-processing fees. [Steam Direct](https://partner.steamgames.com/doc/gettingstarted/appfee) charges US$100 or equivalent per app, recoupable after US$1,000 in adjusted gross revenue. Review current terms and onboarding before budgeting. Add an original screenshot, controls, supported platforms, known issues and credits.
 
+## Check that game assets survive export
+
+| Need | Tool | First check |
+| --- | --- | --- |
+| Pack sprites into a texture atlas | [TexturePacker](https://www.codeandweb.com/texturepacker/documentation) | Pack a small named set, then confirm your engine resolves the same frame names and that nearby sprites do not bleed. Check export-format and plan limits first. |
+| Clean up raster art before packing | [GIMP](https://www.gimp.org/docs/) | Export one layered icon to PNG and check that transparent edges render on both light and dark backgrounds. |
+
+Keep the editable artwork and credits beside the export instructions. A generated atlas should not be the only place a sprite name or license is recorded.
+
 ## Move level layout out of your code
 
 | Need | Tool | First check |
