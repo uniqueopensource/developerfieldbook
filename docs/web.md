@@ -23,3 +23,15 @@
 4. Add a browser test for the complete path. Verify keyboard input, focus after modal close, and no blank page on refresh. If a visual builder is central to the work, demonstrate export/backup and how someone else can maintain it before committing to the paid plan.
 
 For a small React project, follow the [local setup](languages.md). For publication and pricing, use [the deployment guide](deployment.md).
+
+
+## UI checks beyond a basic smoke test
+
+| Need | Tool | Good first target |
+| --- | --- | --- |
+| Review isolated components | [Storybook](https://storybook.js.org/docs) | Write one story each for loading, empty, error, and filled states. Verify a keyboard can reach and operate the actual controls. |
+| Check HTML validity | [Nu HTML Checker](https://validator.w3.org/nu/) | Start with one generated page. Fix duplicate IDs and broken markup before tuning visual details. For private pages, use an approved local instance rather than sending the page to a public validator. |
+| Run automated accessibility checks | [Pa11y](https://pa11y.org/) | Check a small set of local routes in CI. Also test keyboard navigation and headings manually; an automated pass is not WCAG conformance. |
+| Review visual changes across states | [Chromatic](https://www.chromatic.com/pricing) | Compare a small Storybook baseline at two viewport sizes. Check hosted snapshot quotas and do not upload private screenshots without approval. |
+
+A useful start is one form: validate markup, test its normal and error states, and verify focus returns to the right element. Add visual snapshots for stable states only, so dynamic content does not create noisy diffs.
