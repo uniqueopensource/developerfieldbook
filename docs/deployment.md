@@ -24,6 +24,15 @@
 Compare [Microsoft Store](https://learn.microsoft.com/en-us/windows/apps/publish/), [Google Play Console](https://support.google.com/googleplay/android-developer/answer/6112435) and [Apple Developer](https://developer.apple.com/programs/). SDK cost, account fee, testing rules, signing and review are separate. Test a fresh install and an update, verify privacy claims against actual behavior, and use screenshots of your own released app.
 
 
+## Find which step made an application request slow
+
+| Need | Tool | Small test |
+| --- | --- | --- |
+| Inspect trace spans on a development machine | [Jaeger](https://www.jaegertracing.io/docs/) | Trace a synthetic upload through its API and worker. Introduce one known delay and verify the span tree identifies it. |
+| Store and query traces alongside other Grafana data | [Grafana Tempo](https://grafana.com/docs/tempo/latest/) | Send a short set of synthetic traces, look up one trace ID, and document how retention affects the data you need. |
+
+Never put API keys, user data, or complete request bodies in span attributes. A slow span is a clue; compare multiple requests before choosing a fix.
+
 ## Tools for a repeatable software release
 
 | Job | Tool | First check |
