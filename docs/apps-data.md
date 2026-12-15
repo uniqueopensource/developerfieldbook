@@ -22,6 +22,15 @@ Try a fixture with identifier `0007` stored as text, one null quantity, and a ti
 
 Make two fake weekly stock CSVs. Read both, map SKU and Item Code to one ID field, treat IDs as text, reject duplicates, and show file and row on failures. Check totals on a clean batch and confirm a failing batch never overwrites the last good export. Compare row count and total before and after. Document how to run this on fake inputs, without a cloud service.
 
+## Keep SQL visible while checking query types
+
+| Need | Tool | First check |
+| --- | --- | --- |
+| Build queries in TypeScript | [Kysely](https://kysely.dev/docs/intro) | Create a typed schema for a demo orders table. Verify the type check rejects a wrong column name, then run the correct query against a disposable database. |
+| Use Java with database-aware query construction | [jOOQ](https://www.jooq.org/doc/latest/manual/) | Generate or define the table model for a small schema and compare generated SQL with the expected join. Check edition and dialect coverage before adoption. |
+
+A type-safe query can still return the wrong rows. Test empty results and duplicate keys in a real database fixture and check null behavior.
+
 ## A first app that survives install and update
 
 Start with one flow: select a file, inspect results, then save a copy. Test cancel, an unreadable file, large text scale, a small window, and offline behavior. Report permission requirements in plain language. On mobile, test rotation/background-and-return and an older supported device. On desktop, try a fresh install and an update without overwriting user settings. Follow the [store release checklist](deployment.md#desktop-and-mobile-releases).
