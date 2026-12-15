@@ -4,6 +4,23 @@
 
 Use this when your own application will not start, a release is slower, or a build works locally but fails in CI. Start with read-only checks on systems you operate or have permission to inspect. For a suspected security incident, preserve evidence and follow your incident process before restarting or changing anything.
 
+## Verify log transformations with fixture events
+
+[Vector](https://vector.dev/docs/). Send a small fixture with valid and malformed events through a local transform. Check which records survive and confirm personally identifying fields are removed before sending events to an external system.
+
+## Measure one code path before changing it
+
+| Language | Tool | Small test |
+| --- | --- | --- |
+| .NET | [BenchmarkDotNet](https://benchmarkdotnet.org/articles/overview.html) | Compare two implementations using the same representative input and release settings. Record timing spread and, when relevant, allocations. |
+| Rust | [Criterion](https://docs.rs/criterion/latest/criterion/) | Benchmark a parser on the same small and larger fixtures. Separate fixture setup from the measured call and check variability before reporting a win. |
+
+First verify that both versions return the same results. A microbenchmark isolates one operation; confirm the real workflow separately before claiming the whole app got faster.
+
+## Measure which Python code allocates memory
+
+[Memray](https://github.com/bloomberg/memray). Profile a small local process against a synthetic file. Compare two versions using the same input and runtime, then rerun without profiling to confirm the end-to-end effect.
+
 ## Record the first useful evidence
 
 Capture affected versions and environments, first known failure and last known good time in UTC, exact symptom, release or commit ID, and a request/job ID if appropriate. Compare the code, runtime, dependencies, configuration, and infrastructure between the two runs. Redact credentials, private file names, and customer data before sharing logs.
@@ -17,6 +34,10 @@ Capture affected versions and environments, first known failure and last known g
 | A Kubernetes workload restarts | Read [pod events and container logs](https://kubernetes.io/docs/tasks/debug/debug-application/debug-running-pod/) in your namespace before deleting anything. | Separate startup, probes, out-of-memory, and image availability. |
 | A release is slower | Compare equal traffic windows and representative [OpenTelemetry traces](https://opentelemetry.io/docs/concepts/signals/) for the same endpoint. | Identify the first slow component; track latency, volume and errors together. |
 
+## Inspect media metadata before exporting
+
+[MediaInfo](https://mediaarea.net/en/MediaInfo). Use two sample files with the same extension but different codecs. Compare streams, dimensions, and audio tracks before selecting export settings; verify playback on the target device separately.
+
 ## Verify one fix at a time
 
 1. Recreate the normal failure in staging with synthetic data. If it only occurs in production, say so and use the approved change path.
@@ -26,6 +47,28 @@ Capture affected versions and environments, first known failure and last known g
 
 The diagnostic topics in [The Book of Secret Knowledge](https://github.com/trimstray/the-book-of-secret-knowledge) informed this original runbook. Follow the first-party docs above for tool usage. See the [release checks](quality.md) for the steps to take before an incident.
 
+
+## Inspect service logs without a full dashboard
+
+[Dozzle](https://dozzle.dev/). Run a disposable container and verify the viewer shows an expected line while restricting access to the demo. Hosting a log viewer publicly can expose sensitive data.
+
+## Narrow a regression to one change in history
+
+| Need | Tool | Small test |
+| --- | --- | --- |
+| Locate the first commit with a reproducible failure | [Git bisect](https://git-scm.com/docs/git-bisect) | In a clean throwaway checkout, choose one known good and one known bad revision. Use the same deterministic test at each step, then inspect the reported commit. |
+| Browse changes and stages in a terminal | [Lazygit](https://github.com/jesseduffield/lazygit) | Use a small practice repository to compare the working tree and staged diff, then confirm your view against Git before modifying shared history. |
+
+Do not guess on a revision whose dependencies cannot run. A bisect identifies a boundary for investigation; it does not prove the exact line or root cause.
+
+## Review output changes without blindly updating snapshots
+
+| Need | Tool | First check |
+| --- | --- | --- |
+| Check stable outputs in Python tests | [Syrupy](https://github.com/syrupy-project/syrupy) | Snapshot a synthetic summary, introduce one intended field change, then review the diff before updating the stored expectation. |
+| Compare a generated result with an approved example | [ApprovalTests](https://approvaltests.com/) | Use a small deterministic text report. Change one line and verify the test shows a readable difference. |
+
+Normalize timestamps and machine-specific paths where they aren't part of the contract. Keep separate assertions for key behavior instead of accepting any new snapshot simply because the test asked for it.
 
 ## Optional tools for deeper debugging
 

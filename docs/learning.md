@@ -2,6 +2,23 @@
 
 [Fieldbook home](../README.md) · [All guides](README.md)
 
+## Check that a notebook can rerun from scratch
+
+[marimo](https://docs.marimo.io/). Build a small chart from a parameterized source. Change an upstream value and verify only the dependent outputs need to change, then rerun in a fresh environment. Pin packages and make any input files explicit.
+
+## Record a command-line walkthrough without showing private data
+
+| Need | Tool | Small test |
+| --- | --- | --- |
+| Capture a real terminal session | [asciinema CLI](https://docs.asciinema.org/manual/cli/) | Record in a disposable directory with synthetic names. Play the local recording back and check that the terminal never shows credentials, private paths, or private account names. |
+| Regenerate a demo from a text script | [VHS](https://github.com/charmbracelet/vhs) | Keep a tape for the install-and-run steps and regenerate it after the CLI changes. Check output at README width. |
+
+A recording is useful for orientation, but the written commands should remain copyable and work without the recording.
+
+## Write a small interactive Elixir lesson
+
+[Livebook](https://livebook.dev/). Use synthetic input to make a notebook that transforms a list and summarizes the result. Open the saved notebook in a fresh session and verify package setup is documented.
+
 ## Start with a four-week project
 
 | Week | Build | Evidence to keep |
@@ -19,6 +36,19 @@
 | Cloud and data | [Microsoft Learn](https://learn.microsoft.com/training/), [AWS Skill Builder](https://skillbuilder.aws/), [Kaggle Learn](https://www.kaggle.com/learn); some labs, compute and exams are separate. |
 | Student plans | [GitHub Student Developer Pack](https://education.github.com/pack), [JetBrains for education](https://www.jetbrains.com/community/education/#students). A school email alone does not establish current enrollment or commercial rights. |
 | Applied ML | [scikit-learn tutorials](https://scikit-learn.org/stable/tutorial/index.html); hold back a test set, compare a simple baseline, then explain mistakes. |
+
+## Keep research citations attached to working notes
+
+[Zotero](https://www.zotero.org/support/). Add two official papers, check metadata against publisher records, then export a bibliography. Include persistent identifiers and review capitalization rather than trusting imports blindly.
+
+## Make a small runnable lesson available to readers
+
+| Need | Tool | Small test |
+| --- | --- | --- |
+| Publish a notebook as an interactive app | [Voilà](https://voila.readthedocs.io/en/stable/) | Turn a synthetic CSV summary into a simple widget. Verify a fresh reader can run the interaction without editing notebook cells. |
+| Build a book from text and notebook chapters | [Jupyter Book](https://jupyterbook.org/) | Render one explanatory chapter and one sample notebook. Open the published preview and check links, rendered output, and the displayed data. |
+
+Keep credentials and real customer files out of the lesson and published output. Document what readers can run themselves even if the hosted demo is offline.
 
 ## Portfolio projects that show useful skills
 

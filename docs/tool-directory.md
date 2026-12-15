@@ -38,3 +38,15 @@ Start with the problem, not the longest list. Pick a local tool for a one-person
 - **Small team service:** shared schema, migration history, CI, traces without customer data, and an owner for alerts and rollback.
 
 See the [AI pricing chapter](ai.md), [shipping guide](deployment.md) and [self-hosted guide](self-hosted.md) for deeper comparisons. Category coverage was informed by [Awesome DevTools](https://github.com/devtoolsd/awesome-devtools); this table uses original selection notes and first-party links.
+
+
+## Documentation sites and writing checks
+
+| Need | Option | First test |
+| --- | --- | --- |
+| A site for a product handbook | [Astro Starlight](https://starlight.astro.build/) | Build a getting-started page with a sidebar, a code sample, and a link to a nested page. Verify the deployed path and mobile navigation. |
+| Generated Python API docs | [Sphinx](https://www.sphinx-doc.org/en/master/) | Generate a page for one module in a clean build. Check docstring output, API cross-references, and any import-time dependencies. |
+| A versioned technical book | [mdBook](https://rust-lang.github.io/mdBook/) | Create two chapters, set their reading order, and check deep links and code fences after building. |
+| Consistent language and terminology | [Vale](https://vale.sh/docs/) | Start with a short project vocabulary. Check for useful warnings without enforcing style rules inside code examples. |
+
+Pick one publishing framework and start with one build command. Keep the README as the entry point, and confirm that a direct link to a guide works on the deployed site. A passing build does not tell you whether people can follow the instructions; ask a new reader to try one tutorial.
