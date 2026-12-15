@@ -32,6 +32,15 @@ Create README.md before staging. If Git asks for author info, follow [GitHub’s
 Check the tool version, working folder, exact command, first useful error line, and whether the problem reproduces in a fresh folder. For a web request, check the URL, status, and response in the Network tab. For shared bug reports, include a small sample without personal data or secrets. When a CI job differs from your laptop, compare runtime version, environment variables and filesystem paths first.
 
 
+## Separate shell formatting from correctness
+
+| Need | Tool | Small test |
+| --- | --- | --- |
+| Assert script behavior and exit codes | [Bats](https://bats-core.readthedocs.io/en/stable/) | Test a successful call with a filename containing spaces and a rejected call with a missing filename. Check the exit code as well as the message. |
+| Format shell code consistently | [shfmt](https://github.com/mvdan/sh) | Run the formatter in diff mode and inspect the result. Select the dialect your scripts use rather than assuming Bash and POSIX shell are interchangeable. |
+
+These tools apply to supported shell dialects, not PowerShell. Keep a test for actual behavior even when lint and format are clean.
+
 ## Make team setup consistent before the first commit
 
 | Job | Choose | Verify before rolling it out |
