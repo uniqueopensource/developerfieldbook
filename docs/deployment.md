@@ -20,6 +20,10 @@
 
 Use the median across repeated runs. Treat a synthetic run as a controlled comparison, not as a substitute for data from real users.
 
+## Check telemetry routing in a staging collector
+
+[OpenTelemetry Collector](https://opentelemetry.io/docs/collector/). Send synthetic telemetry from one local app to a test destination. Compare event counts before and after a processor change, and avoid forwarding raw headers or sensitive payloads.
+
 ## First deploy: checklist
 
 1. Build locally; for the Vite starter, run npm run build and npm run preview. On the host use the correct install command, Node version, build command, and dist output folder. For a static portfolio without a builder, publish the folder that actually contains index.html.
