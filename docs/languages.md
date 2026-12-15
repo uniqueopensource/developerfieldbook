@@ -69,6 +69,15 @@ Before sharing, record runtime versions, install/run/test commands, expected out
 
 Gradual typing will leave some values unchecked. Runtime validation is still necessary for user input and data read from external files.
 
+## Build a firmware example before choosing hardware
+
+| Need | Tool | First check |
+| --- | --- | --- |
+| Manage board builds from an editor | [PlatformIO](https://docs.piolabs.com/guides/ide/vscode) | Compile one sample for a board you own without flashing it. Record the exact board identifier, framework, and compiler packages. |
+| Try an RTOS application on a simulator | [Zephyr](https://docs.zephyrproject.org/latest/develop/getting_started/index.html) | Follow an official sample for a supported emulated board. Confirm the expected console output before adding drivers or hardware. |
+
+A successful compile does not prove the firmware works on hardware. Verify the board revision and pin assignments before any real deployment.
+
 ## Notebook tools for repeatable analyses
 
 | Need | Tool | First check |
