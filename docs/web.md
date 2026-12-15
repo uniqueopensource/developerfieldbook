@@ -42,6 +42,15 @@ Use a custom visual only when an existing chart doesn't answer the question. Kee
 For a small React project, follow the [local setup](languages.md). For publication and pricing, use [the deployment guide](deployment.md).
 
 
+## Keep stylesheet transforms verifiable
+
+| Need | Tool | First check |
+| --- | --- | --- |
+| Compose CSS transforms with plugins | [PostCSS](https://postcss.org/) | Run one known plugin against a fixture and compare the emitted CSS to an expected file. Confirm the plugin actually ran. |
+| Compile and minify CSS against browser targets | [Lightning CSS](https://lightningcss.dev/) | Build the same stylesheet with two intended browser target sets, then inspect the output and open the page in a supported browser. |
+
+Run a visual check at a narrow width after changing the compiler. A smaller output file does not prove that the important selectors still apply.
+
 ## UI checks beyond a basic smoke test
 
 | Need | Tool | Good first target |
