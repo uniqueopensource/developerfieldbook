@@ -48,6 +48,10 @@ Capture affected versions and environments, first known failure and last known g
 The diagnostic topics in [The Book of Secret Knowledge](https://github.com/trimstray/the-book-of-secret-knowledge) informed this original runbook. Follow the first-party docs above for tool usage. See the [release checks](quality.md) for the steps to take before an incident.
 
 
+## Inspect service logs without a full dashboard
+
+[Dozzle](https://dozzle.dev/). Run a disposable container and verify the viewer shows an expected line while restricting access to the demo. Hosting a log viewer publicly can expose sensitive data.
+
 ## Narrow a regression to one change in history
 
 | Need | Tool | Small test |
