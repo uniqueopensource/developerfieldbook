@@ -52,3 +52,7 @@ Never put API keys, user data, or complete request bodies in span attributes. A 
 | Verify release identity | [Sigstore and Cosign](https://docs.sigstore.dev/) | Verify the expected signing identity and issuer, not just the presence of a signature. Keep signing permissions out of untrusted PR workflows. |
 
 Build the artifact from the intended tag, test the actual download in a clean environment, verify it, and reinstall from the public channel to confirm the published version. Start with the simplest tool your release process needs.
+
+## Give a Rust workspace explicit release steps
+
+[cargo-release](https://github.com/crate-ci/cargo-release). Use a throwaway workspace to preview the planned version and tag changes. Review generated steps and avoid publishing or pushing a tag during rehearsal.
