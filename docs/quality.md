@@ -15,6 +15,10 @@
 
 Keep the exercise bounded, use synthetic data and a staging address you control, and stop on rising errors. Local tools don't imply a subscription; hosted execution and capacity are separate decisions.
 
+## Check SQL style without rewriting queries silently
+
+[SQLFluff](https://docs.sqlfluff.com/). Set the SQL dialect and lint a sample query that has one style error and one syntax problem. Inspect any suggested rewrite rather than treating formatting as validation of query results.
+
 ## Test the behavior users depend on
 
 | Layer | What to prove | Tools |
