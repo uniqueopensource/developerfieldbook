@@ -2,6 +2,10 @@
 
 [Fieldbook home](../README.md) · [All guides](README.md)
 
+## Prototype 2D graphics outside a full engine
+
+[PixiJS](https://pixijs.com/). Draw and animate a small grid of sprites and test resizing. Keep collision and game state separate; a renderer does not provide every part of a game engine.
+
 ## Choose an engine
 
 | Project | Start with | License or cost to check |
@@ -14,6 +18,10 @@
 | C# 2D/3D | [Unity](https://unity.com/products) | Personal eligibility depends on the applicable financial threshold. |
 | High-fidelity 3D | [Unreal Engine](https://www.unrealengine.com/release) | Standard game royalty 5% above first US$1M in qualifying lifetime gross revenue; exceptions apply. |
 | Traditional RPG | [RPG Maker](https://www.rpgmakerweb.com/faq) | Paid editor. Check add-on and asset terms separately. |
+
+## Build one small scene using an entity system
+
+[Bevy](https://bevy.org/learn/quick-start/). Make one character and one collectible with separated systems. Verify collecting an item updates score once and restarting resets state. Check current APIs because examples can target older versions.
 
 ## Build a tiny game people can play
 
@@ -47,14 +55,14 @@ Preview at the game scale using nearest-neighbor rendering when appropriate, and
 
 Start with a playable [itch.io](https://itch.io/docs/creators/payments) demo. If you sell, account for seller-selected revenue share and payment-processing fees. [Steam Direct](https://partner.steamgames.com/doc/gettingstarted/appfee) charges US$100 or equivalent per app, recoupable after US$1,000 in adjusted gross revenue. Review current terms and onboarding before budgeting. Add an original screenshot, controls, supported platforms, known issues and credits.
 
-## Test a conversation before adding art or voice
+## Check that game assets survive export
 
 | Need | Tool | First check |
 | --- | --- | --- |
-| Script dialogue nodes and choices | [Yarn Spinner](https://docs.yarnspinner.dev/) | Write one conversation with two responses and check that each reaches the correct next node in a supported integration. |
-| Write branches that can rejoin around shared text | [ink](https://www.inklestudios.com/ink/) | Prototype a choice that changes a variable, then verify both paths can reach the ending and still reflect the earlier decision. |
+| Pack sprites into a texture atlas | [TexturePacker](https://www.codeandweb.com/texturepacker/documentation) | Pack a small named set, then confirm your engine resolves the same frame names and that nearby sprites do not bleed. Check export-format and plan limits first. |
+| Clean up raster art before packing | [GIMP](https://www.gimp.org/docs/) | Export one layered icon to PNG and check that transparent edges render on both light and dark backgrounds. |
 
-Test keyboard interaction in your game, not just the text preview. Use a long localized line to check that layout remains readable.
+Keep the editable artwork and credits beside the export instructions. A generated atlas should not be the only place a sprite name or license is recorded.
 
 ## Move level layout out of your code
 
