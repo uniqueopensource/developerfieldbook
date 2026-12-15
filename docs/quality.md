@@ -2,6 +2,10 @@
 
 [Fieldbook home](../README.md) · [All guides](README.md)
 
+## Run Rust tests with explicit retries and isolation
+
+[cargo-nextest](https://nexte.st/). Try one suite with several independent tests and one deliberate failure. Verify the nonzero status reaches CI and keep Cargo's separate doctest path where needed.
+
 ## Measure your own staging service under expected load
 
 | Need | Tool | Small test |
@@ -10,6 +14,10 @@
 | Define user workflows in Python | [Locust](https://docs.locust.io/en/stable/what-is-locust.html) | Model a browsing session with pauses, then compare successful request rate and p95 latency before and after one service change. |
 
 Keep the exercise bounded, use synthetic data and a staging address you control, and stop on rising errors. Local tools don't imply a subscription; hosted execution and capacity are separate decisions.
+
+## Check SQL style without rewriting queries silently
+
+[SQLFluff](https://docs.sqlfluff.com/). Set the SQL dialect and lint a sample query that has one style error and one syntax problem. Inspect any suggested rewrite rather than treating formatting as validation of query results.
 
 ## Test the behavior users depend on
 
@@ -43,6 +51,15 @@ Report tests you actually ran and label what remains unverified. A passing unit 
 | Exercise a Flutter app as an integrated build | [Flutter integration tests](https://docs.flutter.dev/testing/integration-tests) | Test a form and its success state using a fake account, then spot-check the same flow on a physical phone. |
 
 Cover a permission denial and a slow transition as separate cases. Clear test state between runs and never rely on a production account.
+
+## Check the same JSON fixture in two runtimes
+
+| Need | Tool | First check |
+| --- | --- | --- |
+| Validate incoming objects in a JavaScript application | [Ajv](https://ajv.js.org/guide/getting-started.html) | Set the schema dialect explicitly and submit one valid fixture, one missing a required field, and one with the wrong type. |
+| Validate the same schema in a Python tool | [python-jsonschema](https://python-jsonschema.readthedocs.io/en/stable/) | Use the same fixtures and verify both validators agree on acceptance. Print field paths, not entire payloads, in validation errors. |
+
+Keep the schema with the application and version it. Schema validation checks shape, not whether the underlying business data is correct.
 
 ## Tools for testing Windows installers and distribution
 
