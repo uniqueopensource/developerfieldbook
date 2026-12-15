@@ -2,6 +2,15 @@
 
 [Fieldbook home](../README.md) · [All guides](README.md)
 
+## Record a command-line walkthrough without showing private data
+
+| Need | Tool | Small test |
+| --- | --- | --- |
+| Capture a real terminal session | [asciinema CLI](https://docs.asciinema.org/manual/cli/) | Record in a disposable directory with synthetic names. Play the local recording back and check that the terminal never shows credentials, private paths, or private account names. |
+| Regenerate a demo from a text script | [VHS](https://github.com/charmbracelet/vhs) | Keep a tape for the install-and-run steps and regenerate it after the CLI changes. Check output at README width. |
+
+A recording is useful for orientation, but the written commands should remain copyable and work without the recording.
+
 ## Start with a four-week project
 
 | Week | Build | Evidence to keep |
