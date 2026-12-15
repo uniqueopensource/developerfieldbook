@@ -4,6 +4,23 @@
 
 Use this page when the Toolkit’s shortlist is too small. Every reference below opens the upstream project, where you can see its latest additions, licenses, and rules. Inclusion is not an endorsement or a promise that a listing is maintained.
 
+## Publish guides across repository versions
+
+[Antora](https://docs.antora.org/antora/latest/). Build docs from two sample repository versions. Verify a cross-link resolves to the selected version and that the old guide remains available after publishing the new one.
+
+## Publish technical notes without maintaining two manuscripts
+
+| Need | Tool | Small test |
+| --- | --- | --- |
+| Convert an existing Markdown document to another format | [Pandoc](https://pandoc.org/MANUAL.html) | Convert a note with a table, image and citation. Inspect the output and verify that captions, links, and citations survived. |
+| Combine analysis, figures and narrative | [Quarto](https://quarto.org/docs/get-started/) | Render a small report with one chart from synthetic data. Build from a fresh checkout and document which packages and rendering dependencies were needed. |
+
+Keep the editable source. Review the generated file separately, and strip any private dataset, author metadata, or local paths that should not be published.
+
+## Reuse source for HTML and print documentation
+
+[Asciidoctor](https://asciidoctor.org/docs/). Convert one sample guide with a callout, code block, and cross-reference. Check output links and code wrapping; PDF needs a suitable converter rather than the HTML renderer.
+
 ## The four reference projects
 
 | Reference | Best for | Toolkit companion | What stays upstream |
@@ -12,6 +29,10 @@ Use this page when the Toolkit’s shortlist is too small. Every reference below
 | [Awesome](https://github.com/sindresorhus/awesome) | Finding a specialist list by language or subject | This discovery library and the topic jump table below | All original list collections, maintainers and contribution rules. |
 | [Developer Roadmap](https://github.com/nilbuild/developer-roadmap) | Interactive, role- and skill-based roadmaps | [Developer roadmaps by role](roadmaps.md) | Interactive charts, project prompts, interviews and further topics at [roadmap.sh](https://roadmap.sh/). |
 | [Awesome Selfhosted](https://github.com/awesome-selfhosted/awesome-selfhosted) | Finding a network service you can operate yourself | [Self-hosted software guide](self-hosted.md) | Full live inventory, detailed categories, license keys and project links. |
+
+## Test print layout separately from the browser view
+
+[WeasyPrint](https://doc.courtbouillon.org/weasyprint/stable/). Render a public one-page sample with a table and footer. Inspect page breaks, readable font sizes, and missing assets in the PDF before choosing defaults.
 
 ## Browse by topic
 
@@ -24,6 +45,15 @@ Use this page when the Toolkit’s shortlist is too small. Every reference below
 | Public test APIs | [Public APIs directory](https://github.com/public-apis/public-apis), [developer tools directory](tool-directory.md) | Check authentication, data rights, rate limits and service availability before building around one. |
 | System design | [System Design Primer](https://github.com/donnemartin/system-design-primer) and [testing guide](quality.md) | Use one design to explain capacity, failure modes and the simplest useful deployment. |
 | AI and coding assistants | [Awesome DevTools](https://github.com/devtoolsd/awesome-devtools), [AI plans and pricing](ai.md) | Compare the same small task, including human review and actual cost. |
+
+## Check what makes a guide hard to use
+
+| Need | Tool | First check |
+| --- | --- | --- |
+| Find broken or changed links | [Lychee](https://lychee.cli.rs/) | Scan a small fixture with one broken local link. For external links, isolate timeouts or rate limits before calling a page permanently broken. |
+| Keep Markdown structure consistent | [markdownlint](https://github.com/DavidAnson/markdownlint) | Add rules for chosen heading and list conventions. Run on one draft, then review the diff before changing older files. |
+
+These checks complement duplicate-link detection: a unique link can still be broken, and a clean style check cannot validate the advice.
 
 ## How to judge a new entry
 
