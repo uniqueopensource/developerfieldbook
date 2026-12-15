@@ -4,6 +4,10 @@
 
 Use this when your own application will not start, a release is slower, or a build works locally but fails in CI. Start with read-only checks on systems you operate or have permission to inspect. For a suspected security incident, preserve evidence and follow your incident process before restarting or changing anything.
 
+## Verify log transformations with fixture events
+
+[Vector](https://vector.dev/docs/). Send a small fixture with valid and malformed events through a local transform. Check which records survive and confirm personally identifying fields are removed before sending events to an external system.
+
 ## Measure one code path before changing it
 
 | Language | Tool | Small test |
