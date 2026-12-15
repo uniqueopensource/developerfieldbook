@@ -1,0 +1,39 @@
+# Game development and creative tools
+
+[Fieldbook home](../README.md) · [All guides](README.md)
+
+## Choose an engine
+
+| Project | Start with | License or cost to check |
+| --- | --- | --- |
+| First 2D or 3D game | [Godot](https://godotengine.org/license/) | MIT; keep the required notices when distributing. |
+| Visual logic, little code | [GDevelop](https://gdevelop.io/pricing) | MIT engine/editor; hosted builds and AI have plan limits. |
+| JavaScript browser game | [Phaser](https://phaser.io/download/license) | MIT framework; optional editor is a separate product. |
+| Dialogue and choices | [Ren’Py](https://www.renpy.org/) | Free; check bundled dependency notices. |
+| Small Lua game | [Defold](https://defold.com/license/) or [LÖVE](https://love2d.org/) | Defold is source-available; LÖVE uses the zlib license. |
+| C# 2D/3D | [Unity](https://unity.com/products) | Personal eligibility depends on the applicable financial threshold. |
+| High-fidelity 3D | [Unreal Engine](https://www.unrealengine.com/release) | Standard game royalty 5% above first US$1M in qualifying lifetime gross revenue; exceptions apply. |
+| Traditional RPG | [RPG Maker](https://www.rpgmakerweb.com/faq) | Paid editor. Check add-on and asset terms separately. |
+
+## Build a tiny game people can play
+
+1. Install Godot and follow the official [first 2D game tutorial](https://docs.godotengine.org/en/stable/getting_started/first_2d_game/index.html).
+2. Give the player one goal: collect three keys and reach an exit. Start with rectangles. Implement movement, collision, restart, and a win screen before making final art.
+3. Export early using [Godot export templates](https://docs.godotengine.org/en/stable/tutorials/export/exporting_projects.html). Test from a fresh folder or browser session. Check keyboard input, audio after interaction, readable HUD at two window sizes, and restarting from both win and loss.
+4. Ship the complete browser export rather than the HTML file alone. For desktop, test a fresh unzip on the supported OS. Write down controls, limitations, and supported platforms.
+
+## Make and license assets
+
+| Need | Option | Check before sharing |
+| --- | --- | --- |
+| 2D artwork | [Krita](https://krita.org/en/about/license/) | Original artwork does not inherit the editor’s GPL. |
+| Models and animation | [Blender](https://www.blender.org/support/faq/) | Imported models, textures, and fonts have their own terms. |
+| Audio cleanup | [Audacity](https://github.com/audacity/audacity) | Editing a recording does not grant distribution rights. |
+| Textures and HDRIs | [Poly Haven](https://polyhaven.com/license) | Assets are CC0; API terms differ. |
+| Music, sprites, and effects | [OpenGameArt](https://opengameart.org/content/faq/) and [Freesound](https://freesound.org/help/faq/) | Check each file. CC BY requires attribution; CC BY-NC bars commercial use. |
+
+In CREDITS.md, record creator, original URL, license and version, required attribution, and modifications. Use placeholders or assets you made if rights are unclear.
+
+## Publish
+
+Start with a playable [itch.io](https://itch.io/docs/creators/payments) demo. If you sell, account for seller-selected revenue share and payment-processing fees. [Steam Direct](https://partner.steamgames.com/doc/gettingstarted/appfee) charges US$100 or equivalent per app, recoupable after US$1,000 in adjusted gross revenue. Review current terms and onboarding before budgeting. Add an original screenshot, controls, supported platforms, known issues and credits.
