@@ -19,6 +19,10 @@
 | High-fidelity 3D | [Unreal Engine](https://www.unrealengine.com/release) | Standard game royalty 5% above first US$1M in qualifying lifetime gross revenue; exceptions apply. |
 | Traditional RPG | [RPG Maker](https://www.rpgmakerweb.com/faq) | Paid editor. Check add-on and asset terms separately. |
 
+## Build one small scene using an entity system
+
+[Bevy](https://bevy.org/learn/quick-start/). Make one character and one collectible with separated systems. Verify collecting an item updates score once and restarting resets state. Check current APIs because examples can target older versions.
+
 ## Build a tiny game people can play
 
 1. Install Godot and follow the official [first 2D game tutorial](https://docs.godotengine.org/en/stable/getting_started/first_2d_game/index.html).
