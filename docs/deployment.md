@@ -11,6 +11,10 @@
 | Other regions | [Alibaba Cloud](https://www.alibabacloud.com/pricing), [Tencent Cloud](https://www.tencentcloud.com/pricing), [OVHcloud](https://www.ovhcloud.com/en/), [Hetzner](https://www.hetzner.com/cloud/) | Check residency, egress, identity, taxes, local support and payment acceptance. |
 | Build and test automation | [GitHub Actions billing](https://docs.github.com/en/billing/managing-billing-for-your-products/managing-billing-for-github-actions/about-billing-for-github-actions), [GitLab CI](https://docs.gitlab.com/ci/), [Woodpecker](https://woodpecker-ci.org/docs/intro) | Runner OS, public/private usage, artifacts, and who maintains self-hosted runners. |
 
+## Review Kubernetes charts before installing them
+
+[Helm](https://docs.helm.sh/docs/intro/quickstart/). Render a small chart with test values before using a cluster. Compare resource names, storage requests, and deployment settings between two configurations. Treat rendering as a review step, not evidence that pods will start.
+
 ## Measure a page before and after a change
 
 | Need | Tool | Small test |
