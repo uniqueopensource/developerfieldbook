@@ -22,6 +22,10 @@ Keep the editable source. Review the generated file separately, and strip any pr
 | [Developer Roadmap](https://github.com/nilbuild/developer-roadmap) | Interactive, role- and skill-based roadmaps | [Developer roadmaps by role](roadmaps.md) | Interactive charts, project prompts, interviews and further topics at [roadmap.sh](https://roadmap.sh/). |
 | [Awesome Selfhosted](https://github.com/awesome-selfhosted/awesome-selfhosted) | Finding a network service you can operate yourself | [Self-hosted software guide](self-hosted.md) | Full live inventory, detailed categories, license keys and project links. |
 
+## Test print layout separately from the browser view
+
+[WeasyPrint](https://doc.courtbouillon.org/weasyprint/stable/). Render a public one-page sample with a table and footer. Inspect page breaks, readable font sizes, and missing assets in the PDF before choosing defaults.
+
 ## Browse by topic
 
 | I’m looking for… | Start here | Next action |
