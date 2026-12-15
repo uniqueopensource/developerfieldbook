@@ -40,6 +40,15 @@ These fill gaps in the short comparison above. Try them on a small project befor
 If a built-in feature already meets the requirement, keep it. This table is for choosing a candidate, not a benchmark ranking.
 
 
+## Regenerate one client without overwriting handwritten code
+
+| Need | Tool | First check |
+| --- | --- | --- |
+| Generate TypeScript clients from an API description | [Orval](https://github.com/orval-labs/orval) | Generate a client for one endpoint, compile a small call site, and confirm a shape change is reflected after regeneration. |
+| Generate code for multiple target languages | [OpenAPI Generator](https://openapi-generator.tech/docs/usage/) | Select and pin one generator, run it twice on the same API sample, and check whether the resulting diffs are stable. |
+
+Separate generated code from custom adapters. Use one integration fixture for success and errors so that a compiling client does not hide a mismatch at runtime.
+
 ## Packaging and publishing Python tools
 
 | Need | Option | How to check it |
