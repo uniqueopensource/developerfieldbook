@@ -17,6 +17,10 @@ Pick one role and build a small project rather than collecting badges for every 
 | Defensive software security | Secrets, least privilege, dependencies, threat modeling | Harden a sample app you control | Document which checks ran, remediate issues, and verify logging avoids secrets. | [OWASP application security guidance](https://cheatsheetseries.owasp.org/) |
 | 2D game developer | Scenes, input, collision, assets and export | One playable level with a restart action | Browser or desktop export works on another device, with credits. | [Godot first 2D game](https://docs.godotengine.org/en/stable/getting_started/first_2d_game/index.html) |
 
+## Prototype a Go-backed desktop app
+
+[Wails](https://github.com/wailsapp/wails). Connect a single Go function to a small UI and check how an error crosses the boundary. Build on the platforms you intend to ship; verify any WebView and compiler prerequisites on a fresh machine.
+
 ## Pick a mobile app starting point based on what you already have
 
 | Starting point | Tool | Small test |
