@@ -60,6 +60,15 @@ Open the printed local URL, edit src/App.tsx, then run npm run build. Use Viteâ€
 Before sharing, record runtime versions, install/run/test commands, expected output and one common setup error. Have someone run it from a fresh clone.
 
 
+## Catch Python API mismatches before running the app
+
+| Need | Tool | Small test |
+| --- | --- | --- |
+| Add static checks to an existing Python package incrementally | [Pyright](https://github.com/microsoft/pyright) | Type one public function and show that passing a number where a path string is required triggers an error. Add checks file by file rather than forcing a whole repository migration. |
+| Run static analysis from a checker maintained by Astral | [ty](https://docs.astral.sh/ty/) | Check the same small typed package, including an import from its normal environment. Compare diagnostics and language support before replacing your existing checker. |
+
+Gradual typing will leave some values unchecked. Runtime validation is still necessary for user input and data read from external files.
+
 ## Notebook tools for repeatable analyses
 
 | Need | Tool | First check |
