@@ -4,6 +4,10 @@
 
 Self-hosting gives you control of the server and data. It also makes you responsible for updates, storage, backups, privacy, and recovery. Start on a private development machine or LAN. Use a managed product when nobody will own those chores.
 
+## Keep Kubernetes environment differences small
+
+[Kustomize](https://kubectl.docs.kubernetes.io/guides/introduction/kustomize/). Build a base and a staging overlay that differ only in replicas and resource limits. Inspect the rendered manifests to confirm an overlay isn't accidentally changing selectors or replacing unrelated lists.
+
 ## Pick one service to start
 
 | Need | Try | What to evaluate first |
@@ -26,9 +30,13 @@ Self-hosting gives you control of the server and data. It also makes you respons
 | Local AI UI | [Open WebUI](https://docs.openwebui.com/) with [Ollama](https://ollama.com/) | Check project and model licenses, memory and where requests go. Avoid exposing your endpoint publicly. |
 | Search and indexing | [Meilisearch](https://www.meilisearch.com/docs), [Typesense](https://typesense.org/docs/) | Measure index storage and decide how to rebuild if a drive fails. |
 
-## Validate an app configuration before startup
+## Check that a snapshot can actually be restored
 
-[CUE](https://cuelang.org/docs/). Define an integer port and a required service name, then test acceptable and invalid fixtures. Run validation before deploying; schema checks do not prove the service is reachable.
+| Need | Tool | First check |
+| --- | --- | --- |
+| Create encrypted snapshots across supported storage backends | [Kopia](https://kopia.io/docs/getting-started/) | Disconnect from the original test folder after taking a snapshot. Restore a directory to a separate folder using the recovery credentials. |
+
+A completed backup is not a recovery test. Store recovery credentials separately, estimate restore time, and check which folders and permissions are included.
 
 ## Starter project: a private team wiki
 
@@ -38,3 +46,7 @@ Self-hosting gives you control of the server and data. It also makes you respons
 4. Keep an update checklist and a rollback note. Estimate compute, storage, off-machine backups, and time before moving real data.
 
 Free software does not mean free infrastructure. Check the exact edition and license for each project, especially if you plan to resell hosting or rebrand the service. For categories beyond these picks, see the complete [Awesome Selfhosted GitHub index](https://github.com/awesome-selfhosted/awesome-selfhosted) and its [browsable catalog](https://awesome-selfhosted.net/). These notes are independently written; the upstream catalog stays the source for its complete inventory.
+
+## Test an automation with harmless inputs first
+
+[Activepieces](https://www.activepieces.com/docs). Build a local sample that takes a synthetic record and formats a result. Turn off any real delivery actions until you can see which branch runs and how inputs are stored.
