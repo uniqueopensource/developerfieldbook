@@ -28,6 +28,14 @@ Use the median across repeated runs. Treat a synthetic run as a controlled compa
 4. Set usage alerts, enforce spending caps where supported, and check what happens after free quota ends. Track compute, database, storage, data transfer, domains and backups separately.
 5. Document the last good version and rollback steps. Test a rollback on sample data before sharing the launch. Add [OpenTelemetry](https://opentelemetry.io/docs/) or [Sentry](https://sentry.io/pricing/) only once you know which signals you need; avoid recording secrets or customer data in logs.
 
+## Rehearse server setup on a disposable machine
+
+| Need | Tool | First check |
+| --- | --- | --- |
+| Manage state across a set of machines | [Salt](https://docs.saltproject.io/en/latest/topics/tutorials/walkthrough.html) | Apply a file state to one disposable instance first. Compare the intended state with what exists before expanding the scope. |
+
+Keep secrets out of examples and protect access credentials. Test rollback on the same disposable machine before applying changes to any shared system.
+
 ## Desktop and mobile releases
 
 Compare [Microsoft Store](https://learn.microsoft.com/en-us/windows/apps/publish/), [Google Play Console](https://support.google.com/googleplay/android-developer/answer/6112435) and [Apple Developer](https://developer.apple.com/programs/). SDK cost, account fee, testing rules, signing and review are separate. Test a fresh install and an update, verify privacy claims against actual behavior, and use screenshots of your own released app.
