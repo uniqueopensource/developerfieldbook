@@ -1,10 +1,23 @@
 # Developer Toolkit A–Z
 
-![UniqueOSS Developer Toolkit A–Z: languages, web, mobile, games, AI tools, testing and deployment](assets/toolkit-banner.svg)
+![Developer Toolkit A–Z by UniqueOSS. Choose your tools. Build your first project.](assets/toolkit-banner.svg)
 
 An open-source developer toolkit and programming roadmap for students and software developers. Find free and paid tools for Python and JavaScript, web and mobile apps, game development, databases, DevOps, testing, and AI coding. Start with what you want to build, then open the guide that fits.
 
 [Full handbook](docs/README.md) · [Tool directory](docs/tool-directory.md) · [Tool notes](docs/tool-notes/README.md) · [Suggest a tool or correction](CONTRIBUTING.md)
+
+## Find what you need
+
+| I want to… | Start here |
+| --- | --- |
+| Learn Python, JavaScript, or another language | [Languages and frameworks](docs/languages.md) |
+| Build a website or a mobile app | [Web development](docs/web.md) · [Mobile and desktop development](docs/apps-data.md) |
+| Make my first game | [Game development](docs/games.md) |
+| Compare local and hosted AI coding tools | [AI tools, agents, and pricing](docs/ai.md) |
+| Test, deploy, and release a project | [Testing](docs/quality.md) · [Cloud and deployment](docs/deployment.md) |
+| Pick a first project or find a specific tool | [Student learning paths](docs/learning.md) · [Tool directory](docs/tool-directory.md) |
+
+If the Toolkit helps you find a tool or finish a project, star it so you can find it again.
 
 ## Contents
 
