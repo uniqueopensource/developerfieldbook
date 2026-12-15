@@ -1,25 +1,33 @@
 # Developer Toolkit A–Z
 
-![UniqueOSS Developer Toolkit A–Z: languages, web, mobile, games, AI tools, testing and deployment](assets/toolkit-banner.svg)**[Open the full handbook →](docs/README.md)**
+![UniqueOSS Developer Toolkit A–Z: languages, web, mobile, games, AI tools, testing and deployment](assets/toolkit-banner.svg)
 
-[Tool directory](docs/tool-directory.md) · [Role roadmaps](docs/roadmaps.md) · [Self-hosted software](docs/self-hosted.md) · [Discovery library and sources](docs/discovery.md)
+A practical guide to choosing tools, learning the basics, and shipping a first project. Start with what you want to build, then open the guide that fits.
 
-| Learn | Build | Ship |
-| --- | --- | --- |
-| [Workstation and Git](docs/setup.md) | [Web UI and visual builders](docs/web.md) | [Hosting and releases](docs/deployment.md) |
-| [Languages and frameworks](docs/languages.md) | [Data, mobile and desktop](docs/apps-data.md) | [Testing and collaboration](docs/quality.md) |
-| [Student paths and projects](docs/learning.md) | [Games and creative tools](docs/games.md) | [AI tools, agents and prices](docs/ai.md) |
+[Full handbook](docs/README.md) · [Tool directory](docs/tool-directory.md) · [Suggest a tool or correction](CONTRIBUTING.md)
 
-[Suggest a correction or add a tool](CONTRIBUTING.md)
+## Contents
 
-
-**A practical guide to building software, games, and AI projects.** Pick a project, choose a stack you can afford, and find the official docs without sorting through a directory of ads.
-
-Maintained by [UniqueOSS](https://uniqueoss.com/) · Pricing snapshot: **15 December 2026**
-
-[Start here](#start-here) · [Languages and frameworks](#languages-and-frameworks) · [Everyday tools](#everyday-tools) · [Build without much code](#build-without-much-code) · [Games and creative work](#games-and-creative-work) · [Cloud and deployment](#cloud-and-deployment) · [AI plans and prices](#ai-plans-and-prices) · [Learning and first projects](#learning-and-first-projects)
+- [Start here](#start-here)
+- [Languages and frameworks](#languages-and-frameworks)
+- [Everyday tools](#everyday-tools)
+- [Computer science and system design](#computer-science-and-system-design)
+- [Build without much code](#build-without-much-code)
+- [Games and creative work](#games-and-creative-work)
+- [Cloud and deployment](#cloud-and-deployment)
+- [AI plans and prices](#ai-plans-and-prices)
+- [Learning and first projects](#learning-and-first-projects)
 
 ## Start here
+
+
+- [Role roadmaps](docs/roadmaps.md): Pick a path and a milestone you can finish.
+
+- [Workstation and Git](docs/setup.md): Set up a clean machine and learn the everyday Git workflow.
+
+
+<details>
+<summary>Pick a first project and a small stack</summary>
 
 | I want to build… | My first stack | Ship this before adding anything else |
 |---|---|---|
@@ -33,7 +41,19 @@ Maintained by [UniqueOSS](https://uniqueoss.com/) · Pricing snapshot: **15 Dece
 
 **Price labels:** Free/open source means no license fee for the tool under the stated terms. Free tier means limits apply. Self-hosted still needs hardware or hosting. Commercial rights, hosted plans, paid model use, and fees to publish an app are separate. This is a growing guide, not a claim to list every tool.
 
+</details>
+
+
 ## Languages and frameworks
+
+
+- [Language handbook](docs/languages.md): Find official guides and choose a build and test setup.
+
+- [Package choices](docs/package-choices.md): Compare dependencies by the job they need to do.
+
+
+<details>
+<summary>Compare languages, build tools, and test runners</summary>
 
 | Language | Learn from | Build with | Test with |
 |---|---|---|---|
@@ -59,7 +79,21 @@ Maintained by [UniqueOSS](https://uniqueoss.com/) · Pricing snapshot: **15 Dece
 
 Most entries above can be used locally without buying a hosting plan. Check each project’s license and hardware requirements before distributing your app.
 
+</details>
+
+
 ## Everyday tools
+
+
+- [Testing and collaboration](docs/quality.md): Check changes before shipping them.
+
+- [Defensive debugging](docs/debugging.md): Find the first useful clue and verify a fix.
+
+- [Data, mobile, and desktop](docs/apps-data.md): Choose tools for a report, a phone app, or a desktop utility.
+
+
+<details>
+<summary>Compare tools for editing, testing, data, and debugging</summary>
 
 | Job | Start free | When to consider paying |
 |---|---|---|
@@ -72,7 +106,24 @@ Most entries above can be used locally without buying a hosting plan. Check each
 | Debug production | [OpenTelemetry](https://opentelemetry.io/docs/), [Grafana](https://grafana.com/pricing/), [Sentry](https://sentry.io/pricing/) | Retention, ingest, and alerts beyond your plan limits. Never send secrets in logs. |
 | Data analysis and charts | [pandas](https://pandas.pydata.org/docs/), [DuckDB](https://duckdb.org/docs/), [Plotly](https://plotly.com/python/), [Power BI](https://www.microsoft.com/en-us/power-platform/products/power-bi/pricing) | Collaboration, refresh, hosted compute, and sharing can cost money even if the editor is free. |
 
+</details>
+
+
+## Computer science and system design
+
+- [System design and computer science foundations](docs/system-design.md): Work through a complete reporting-service example, with estimates and test cases.
+
+
 ## Build without much code
+
+
+- [Web UI and visual builders](docs/web.md): Prototype an interface and test the result on a narrow screen.
+
+- [Self-hosted software](docs/self-hosted.md): Compare running tools yourself with using a hosted service.
+
+
+<details>
+<summary>Compare visual builders and automation tools</summary>
 
 | Tool | What it’s good for | Free vs. paid |
 |---|---|---|
@@ -82,7 +133,17 @@ Most entries above can be used locally without buying a hosting plan. Check each
 | [n8n](https://n8n.io/pricing/) | Connect services you own or are allowed to use | Self-hosted Community Edition and paid cloud options. Review its [license](https://docs.n8n.io/sustainable-use-license/) for commercial redistribution or managed offerings. |
 | [Appsmith](https://www.appsmith.com/pricing) | Simple internal tools and dashboards | Free starting option; check seats and enterprise features separately. |
 
+</details>
+
+
 ## Games and creative work
+
+
+- [Game development guide](docs/games.md): Choose an engine, build a playable level, and check asset rights.
+
+
+<details>
+<summary>Compare engines, assets, and storefronts</summary>
 
 | Tool | Best for | License or price note |
 |---|---|---|
@@ -97,7 +158,17 @@ Most entries above can be used locally without buying a hosting plan. Check each
 | [Poly Haven](https://polyhaven.com/license), [OpenGameArt](https://opengameart.org/content/faq), [Freesound](https://freesound.org/help/faq/) | Textures, props, sprites, and sound effects | Poly Haven assets are CC0; OpenGameArt and Freesound licenses vary by asset. Do not assume a download is cleared for commercial use. |
 | [itch.io](https://itch.io/docs/creators/payments), [Steam Direct](https://partner.steamgames.com/doc/gettingstarted/appfee) | Publish a game | itch.io has seller-set revenue share and separate processing fees. Steam Direct charges US$100 per app, recoupable after US$1,000 in adjusted gross revenue under its terms. |
 
+</details>
+
+
 ## Cloud and deployment
+
+
+- [Hosting and releases](docs/deployment.md): Deploy a first version, verify it works, and plan a rollback.
+
+
+<details>
+<summary>Compare hosting, deployment, and publishing options</summary>
 
 | Job | Options and official pricing | Limit to check first |
 |---|---|---|
@@ -109,7 +180,17 @@ Most entries above can be used locally without buying a hosting plan. Check each
 | CI and release | [GitHub Actions billing](https://docs.github.com/en/billing/concepts/product-billing/github-actions), [GitLab CI](https://docs.gitlab.com/ci/), [Woodpecker](https://woodpecker-ci.org/docs/) | Public versus private minutes, runner OS, artifacts, and whether self-hosted runners need maintenance. |
 | Mobile and desktop stores | [Apple Developer](https://developer.apple.com/programs/whats-included/), [Google Play Console](https://support.google.com/googleplay/android-developer/answer/6112435), [Microsoft Store](https://learn.microsoft.com/en-us/windows/apps/publish/) | Developer account, identity, testing, and store fees are separate from the cost of the framework. |
 
+</details>
+
+
 ## AI plans and prices
+
+
+- [AI tools and agents](docs/ai.md): Compare local and hosted tools. Chat subscriptions and API usage are billed separately.
+
+
+<details>
+<summary>See the pricing snapshot: 15 December 2026</summary>
 
 **Do not confuse chat with API billing.** The prices below are examples in USD before taxes. API prices are for **one million text input/output tokens**, not monthly subscriptions. Regions, caching, long prompts, off-peak windows, search, images, audio, and agent tools can change your bill. Check the source before paying or deploying.
 
@@ -141,7 +222,19 @@ Most entries above can be used locally without buying a hosting plan. Check each
 
 Use the smallest model that passes your own sample tasks. Keep secrets outside prompts, restrict agent permissions, review diffs and deploy only after tests pass. A free tool should not receive private files just because it has no invoice.
 
+</details>
+
+
 ## Learning and first projects
+
+
+- [Student paths and projects](docs/learning.md): Build something you can explain and share.
+
+- [Discovery library](docs/discovery.md): Find curated sources and deeper reading.
+
+
+<details>
+<summary>See courses, student offers, and the project ladder</summary>
 
 | Resource | Use it for |
 |---|---|
@@ -151,10 +244,18 @@ Use the smallest model that passes your own sample tasks. Keep secrets outside p
 
 **Project ladder:** (1) build a CSV checker or a personal site; (2) add automated tests and deploy a small service; (3) make a game or mobile app and test it on another device; (4) add a small AI feature with a spending limit, or keep it local. At every step include setup instructions, a screenshot or demo, a clean example without private data, known limits, and a way to report bugs.
 
-### Tools from the maintainers
+</details>
 
+
+## Contributing
+
+- [Contribution guide](CONTRIBUTING.md): Suggest a correction or a useful tool.
+
+### Tools from the maintainers
 These are UniqueOSS projects, not independent recommendations: [PermissionProof](https://uniqueoss.com/docs/permissionproof) for checking permission behavior, [MergeCrew](https://uniqueoss.com/docs/mergecrew) for reviewing work across separate coding-agent checkouts, and [Notebook Doctor](https://uniqueoss.com/docs/notebookdoctor) for static notebook checks.
 
 ### Keep the guide accurate
 
 Open an issue or pull request with the tool’s official link, a specific use case, platforms, free limits, paid trigger, and the date checked. Name the currency, region and billing basis for prices. Disclose affiliation. No referral links, paid placement, copied descriptions, or claims that a tool is free forever. Vendor tools and assets keep their own terms. This guide is independent and does not endorse a provider.
+
+Maintained by [UniqueOSS](https://uniqueoss.com/). The topic-first layout was inspired by [Every Programmer Should Know](https://github.com/mtdvio/every-programmer-should-know); the Toolkit’s guides and comparisons are its own.

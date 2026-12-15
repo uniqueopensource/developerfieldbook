@@ -12,29 +12,32 @@
 | Cross-platform mobile | [Flutter](https://docs.flutter.dev/) or [React Native](https://reactnative.dev/docs/getting-started) | Platform-specific signing, accessibility and package support still apply. |
 | Desktop utility | [.NET Windows desktop](https://learn.microsoft.com/en-us/dotnet/desktop/), [Tauri](https://v2.tauri.app/start/) or [Electron](https://www.electronjs.org/docs/latest/) | Compare installer size, target OS, updates and stability on smaller screens. |
 
+## Check rerun behavior in a Python dashboard
+
+[Streamlit](https://docs.streamlit.io/). Make a small synthetic CSV summary with a date filter and a download. Change the filter twice and confirm the export matches the visible result rather than a stale cached run. Use local test credentials and synthetic files.
+
 ## Exchange typed tables without relying on CSV inference
 
 [Apache Arrow IPC](https://arrow.apache.org/docs/python/ipc.html) can preserve an explicit table schema for a handoff between compatible programs. Use it when an intermediate file is losing types on import, not merely because it is newer than CSV.
 
 Try a fixture with identifier `0007` stored as text, one null quantity, and a timezone-aware timestamp. Write and read it with the consumers you support, then compare schema and values. If another team only has a spreadsheet, keep a separate CSV export and document its import types.
 
+## Build a data report from a synthetic dataset
+
+[Observable Framework](https://observablehq.github.io/framework/). Create one chart with a small fixture, build the static output, and open the result without the dev server. Inspect the published files to ensure all embedded data is intentionally public.
+
 ## A first data project that catches real errors
 
 Make two fake weekly stock CSVs. Read both, map SKU and Item Code to one ID field, treat IDs as text, reject duplicates, and show file and row on failures. Check totals on a clean batch and confirm a failing batch never overwrites the last good export. Compare row count and total before and after. Document how to run this on fake inputs, without a cloud service.
-
-## Keep SQL visible while checking query types
-
-| Need | Tool | First check |
-| --- | --- | --- |
-| Build queries in TypeScript | [Kysely](https://kysely.dev/docs/intro) | Create a typed schema for a demo orders table. Verify the type check rejects a wrong column name, then run the correct query against a disposable database. |
-| Use Java with database-aware query construction | [jOOQ](https://www.jooq.org/doc/latest/manual/) | Generate or define the table model for a small schema and compare generated SQL with the expected join. Check edition and dialect coverage before adoption. |
-
-A type-safe query can still return the wrong rows. Test empty results and duplicate keys in a real database fixture and check null behavior.
 
 ## A first app that survives install and update
 
 Start with one flow: select a file, inspect results, then save a copy. Test cancel, an unreadable file, large text scale, a small window, and offline behavior. Report permission requirements in plain language. On mobile, test rotation/background-and-return and an older supported device. On desktop, try a fresh install and an update without overwriting user settings. Follow the [store release checklist](deployment.md#desktop-and-mobile-releases).
 
+
+## Add embedded search to a local application
+
+[SQLite FTS5](https://www.sqlite.org/fts5.html). Index a dozen synthetic notes. Verify a phrase match, no match, then deletion and update. Confirm the SQLite library that ships with your app supports the extension.
 
 ## Choose a chart tool you can share with another developer
 
@@ -44,6 +47,15 @@ Start with one flow: select a file, inspect results, then save a copy. Test canc
 | Build a chart inside a JavaScript notebook or page | [Observable Plot](https://observablehq.github.io/plot/) | Chart the same fixture with axis units and a readable measure label, then resize the output to see whether labels overlap. |
 
 Before adding animation, make the chart understandable in a static screenshot and provide a table or summary for readers who cannot interact with it.
+
+## Catch coordinate and data problems before publishing a map
+
+| Need | Tool | First check |
+| --- | --- | --- |
+| Inspect or convert geographic data through a repeatable command | [GDAL](https://gdal.org/en/stable/) | Convert a tiny public test layer into a supported output format, then compare feature count and coordinate reference metadata. |
+| Examine map layers and rows visually | [QGIS](https://docs.qgis.org/latest/en/docs/user_manual/) | Overlay two public layers and verify a known landmark lines up. Check both the stored and display projections before editing geometry. |
+
+Use synthetic or public coordinates for practice. Comparing points without a consistent reference system can produce an apparently plausible but wrong map.
 
 ## Data quality and publishing tools
 
@@ -55,3 +67,7 @@ Before adding animation, make the chart understandable in a static screenshot an
 | Transform data with versioned SQL | [dbt](https://docs.getdbt.com/) | Build one staging model plus one report against a supported database. Add a not-null or unique test and compare totals to the raw data. Hosted plans and warehouse use may cost extra. |
 
 Start with one weekly report. Save a deliberately broken input and make sure it is rejected before the last successful export gets replaced.
+
+## Describe tabular data before handing it over
+
+[Frictionless](https://framework.frictionlessdata.io/). Define a small table schema with a required field and a type. Validate clean and broken CSV fixtures and confirm the report points to the relevant row.
