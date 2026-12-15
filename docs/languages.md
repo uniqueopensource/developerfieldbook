@@ -37,6 +37,10 @@ npm run dev
 
 Open the printed local URL, edit src/App.tsx, then run npm run build. Use Vite’s vanilla template instead if you’re learning JavaScript without React. Read the [TypeScript Handbook](https://www.typescriptlang.org/docs/handbook/intro.html).
 
+## Test a Python desktop form on two display scales
+
+[PySide6](https://doc.qt.io/qtforpython-6/). Build a tiny form and verify tab order, keyboard activation, and resizing at two display scales. Check what Qt libraries ship with the package and review applicable license terms before distributing.
+
 ## Java, C#, Rust and Go: first commands
 
 | Stack | Setup and expected result |
