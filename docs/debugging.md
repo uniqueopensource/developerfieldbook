@@ -45,6 +45,15 @@ The diagnostic topics in [The Book of Secret Knowledge](https://github.com/trims
 
 Do not guess on a revision whose dependencies cannot run. A bisect identifies a boundary for investigation; it does not prove the exact line or root cause.
 
+## Review output changes without blindly updating snapshots
+
+| Need | Tool | First check |
+| --- | --- | --- |
+| Check stable outputs in Python tests | [Syrupy](https://github.com/syrupy-project/syrupy) | Snapshot a synthetic summary, introduce one intended field change, then review the diff before updating the stored expectation. |
+| Compare a generated result with an approved example | [ApprovalTests](https://approvaltests.com/) | Use a small deterministic text report. Change one line and verify the test shows a readable difference. |
+
+Normalize timestamps and machine-specific paths where they aren't part of the contract. Keep separate assertions for key behavior instead of accepting any new snapshot simply because the test asked for it.
+
 ## Optional tools for deeper debugging
 
 The runbook above starts with built-in logs and simple checks. Add a specialized tool only if it answers a specific question. Use a test machine or a host you operate, and keep diagnostic output private unless it is safe to share.
