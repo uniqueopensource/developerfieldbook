@@ -67,3 +67,7 @@ Use synthetic or public coordinates for practice. Comparing points without a con
 | Transform data with versioned SQL | [dbt](https://docs.getdbt.com/) | Build one staging model plus one report against a supported database. Add a not-null or unique test and compare totals to the raw data. Hosted plans and warehouse use may cost extra. |
 
 Start with one weekly report. Save a deliberately broken input and make sure it is rejected before the last successful export gets replaced.
+
+## Describe tabular data before handing it over
+
+[Frictionless](https://framework.frictionlessdata.io/). Define a small table schema with a required field and a type. Validate clean and broken CSV fixtures and confirm the report points to the relevant row.
