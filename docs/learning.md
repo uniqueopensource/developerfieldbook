@@ -1,0 +1,30 @@
+# Learning paths, portfolio projects and student resources
+
+[Fieldbook home](../README.md) · [All guides](README.md)
+
+## Start with a four-week project
+
+| Week | Build | Evidence to keep |
+| --- | --- | --- |
+| 1: foundations | A campus event page, expense tracker, or CSV summary | A README, screenshots, and three real use cases with synthetic sample data. |
+| 2: correctness | Add validation and error messages | Tests for normal data, empty data, invalid input and reruns. |
+| 3: distribution | Deploy the site, package a desktop app or share a game demo | A link or release download, supported systems, known limitations. |
+| 4: feedback | Ask a classmate to install it from a fresh clone | Fix the first setup problem, document how you checked it, and add a small changelog. |
+
+| Path | Free materials and practical starting point |
+| --- | --- |
+| CS basics | [Harvard CS50x](https://cs50.harvard.edu/x/); practice decomposition, arrays, tests and Git. |
+| Web dev | [freeCodeCamp](https://www.freecodecamp.org/learn/), [The Odin Project](https://www.theodinproject.com/paths), [MDN](https://developer.mozilla.org/en-US/docs/Learn_web_development). |
+| Programming practice | [Exercism](https://exercism.org/tracks), [Advent of Code](https://adventofcode.com/); solve one problem and explain the tradeoff. |
+| Cloud and data | [Microsoft Learn](https://learn.microsoft.com/training/), [AWS Skill Builder](https://skillbuilder.aws/), [Kaggle Learn](https://www.kaggle.com/learn); some labs, compute and exams are separate. |
+| Student plans | [GitHub Student Developer Pack](https://education.github.com/pack), [JetBrains for education](https://www.jetbrains.com/community/education/#students). A school email alone does not establish current enrollment or commercial rights. |
+| Applied ML | [scikit-learn tutorials](https://scikit-learn.org/stable/tutorial/index.html); hold back a test set, compare a simple baseline, then explain mistakes. |
+
+## Portfolio projects that show useful skills
+
+- **CSV quality checker:** reject a missing column, preserve leading zeros in identifiers, report the exact row, and keep the last working export. Include demo files and expected output.
+- **Campus dashboard:** filter and sort accessible tables, show an empty state, and build a responsive layout without private student records.
+- **Tiny playable game:** one level, controls on the page, one documented export and asset credits.
+- **Local note search:** search sample notes, rank matches, and test blank queries; add AI only if the baseline is too limited.
+
+Link to one clear demo and one readable repo per project. On a resume, describe the problem, what you built, and what you measured. Don’t claim performance or users you didn’t measure. For interviews, practice explaining why you chose the simplest stack, how you tested it, and what you’d change next.
