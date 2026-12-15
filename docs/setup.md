@@ -30,3 +30,12 @@ Create README.md before staging. If Git asks for author info, follow [GitHub’s
 ## Troubleshoot in five minutes
 
 Check the tool version, working folder, exact command, first useful error line, and whether the problem reproduces in a fresh folder. For a web request, check the URL, status, and response in the Network tab. For shared bug reports, include a small sample without personal data or secrets. When a CI job differs from your laptop, compare runtime version, environment variables and filesystem paths first.
+
+## Keep project settings out of your global shell
+
+| Need | Tool | First check |
+| --- | --- | --- |
+| Load non-secret project settings on entry and remove them on exit | [direnv](https://direnv.net/) | Add a harmless demo variable in a reviewed .envrc. Confirm it appears inside the project and disappears when you leave. Review the file before allowing it because it can run shell code. |
+| Share a shell with pinned packages and local development services | [devenv](https://devenv.sh/getting-started/) | Start with one runtime, commit the lockfile, and compare version output from two fresh checkouts. Check Nix and platform setup before recommending it to the whole team. |
+
+Choose the simpler option if your only need is a variable or two. Don't commit real secrets as examples or load them into an untrusted checkout.
