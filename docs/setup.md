@@ -58,6 +58,10 @@ Never start by adding your entire home directory. Keep passwords, tokens and mac
 
 These tools apply to supported shell dialects, not PowerShell. Keep a test for actual behavior even when lint and format are clean.
 
+## Pin native dependencies in a local project environment
+
+[Pixi](https://pixi.prefix.dev/latest/). Create an environment with one native dependency and a test command. Recreate it from a clean clone and compare resolved versions on supported platforms before committing the lockfile.
+
 ## Make team setup consistent before the first commit
 
 | Job | Choose | Verify before rolling it out |
