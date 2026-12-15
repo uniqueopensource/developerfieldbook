@@ -46,6 +46,14 @@ Open the printed local URL, edit src/App.tsx, then run npm run build. Use Viteâ€
 | Rust | Install [rustup](https://www.rust-lang.org/tools/install), run cargo new file_counter, enter that folder, then cargo run and cargo test. Zero tests is expected until you add one. |
 | Go | Install [Go](https://go.dev/doc/install), create a folder, run go mod init example.com/first-go, save a package main with func main() and run go run . followed by go build . [Go Tour](https://go.dev/tour/). |
 
+## Create a portable native build
+
+| Need | Tool | First check |
+| --- | --- | --- |
+| Describe builds in a concise project file | [Meson](https://mesonbuild.com/Quick-guide.html) | Configure a separate build directory and add one test. Check how the project locates a dependency when it is unavailable. |
+
+Record compiler, generator, and dependency versions. A successful build on your machine does not demonstrate that another compiler or platform is supported.
+
 ## Other tracks
 
 | Track | Official starting points |
