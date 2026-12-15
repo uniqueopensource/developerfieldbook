@@ -34,6 +34,15 @@ Do not build sentences by joining translated fragments. Check a long label at a 
 For a small React project, follow the [local setup](languages.md). For publication and pricing, use [the deployment guide](deployment.md).
 
 
+## Make small, legible images for a web page
+
+| Need | Tool | First check |
+| --- | --- | --- |
+| Resize and convert images in a Node pipeline | [Sharp](https://sharp.pixelplumbing.com/) | Use one landscape and one portrait fixture. Check the result's dimensions, file size, and whether orientation is preserved as intended. |
+| Transform a folder of images without adding a Node module | [ImageMagick](https://imagemagick.org/) | Export named test copies into a separate folder and compare one textured photo and one icon at the actual display size. |
+
+Keep original images unchanged. Compare visual quality at the size readers see, and don't treat smaller files as an improvement if text becomes unreadable.
+
 ## UI checks beyond a basic smoke test
 
 | Need | Tool | Good first target |
