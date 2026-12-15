@@ -25,3 +25,11 @@ jobs:
           BASE_SHA: ${{ github.event.pull_request.base.sha }}
           HEAD_SHA: ${{ github.event.pull_request.head.sha }}
         run: node scripts/check-duplicate-links.mjs "$BASE_SHA" "$HEAD_SHA"
+
+      - name: Report links already listed in other guides
+        env:
+          BASE_SHA: ${{ github.event.pull_request.base.sha }}
+          HEAD_SHA: ${{ github.event.pull_request.head.sha }}
+        run: |
+          node scripts/report-cross-guide-links.mjs --self-test
+          node scripts/report-cross-guide-links.mjs "$BASE_SHA" "$HEAD_SHA"

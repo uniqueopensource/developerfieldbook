@@ -18,10 +18,9 @@ function normalizedUrl(raw) {
     return url.href;
   } catch {
     // Malformed URLs belong to a separate syntax check.
-  }
-}
+  }}
 
-function destinations(markdown) {
+export function destinations(markdown) {
   const links = new Map();
   let fence;
   for (const [i, source] of markdown.split(/\r?\n/).entries()) {

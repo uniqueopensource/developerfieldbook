@@ -26,3 +26,10 @@ Third-party products and assets retain their own terms. Never paste credentials,
 PR CI reports newly increased duplicate external Markdown links within an individual file. It ignores tracking parameters, but it keeps different anchors and functional query values distinct. Reusing a reference in another guide is fine. Existing repeats do not fail a PR unless their count increases. Fenced examples, inline code, images, and relative links are excluded. The check does not open URLs or verify external sites.
 
 Run the checker tests with Node.js 24: `node --test scripts/check-duplicate-links.test.mjs`.
+
+
+### Find links that are already listed elsewhere
+
+On each pull request, open the **Checks** tab and select **Duplicate external Markdown links**. The job summary lists new external links already present in another Markdown file, with the existing file name and line number. Reusing a link across guides is allowed; the report is informational. The separate same-file duplicate check still rejects newly increased repetitions. These checks compare link destinations, not tool names or lookalike sites.
+
+The report has a self-test and the duplicate checker uses the [Node.js test runner](https://nodejs.org/api/test.html).
