@@ -47,6 +47,15 @@ Preview at the game scale using nearest-neighbor rendering when appropriate, and
 
 Start with a playable [itch.io](https://itch.io/docs/creators/payments) demo. If you sell, account for seller-selected revenue share and payment-processing fees. [Steam Direct](https://partner.steamgames.com/doc/gettingstarted/appfee) charges US$100 or equivalent per app, recoupable after US$1,000 in adjusted gross revenue. Review current terms and onboarding before budgeting. Add an original screenshot, controls, supported platforms, known issues and credits.
 
+## Test a conversation before adding art or voice
+
+| Need | Tool | First check |
+| --- | --- | --- |
+| Script dialogue nodes and choices | [Yarn Spinner](https://docs.yarnspinner.dev/) | Write one conversation with two responses and check that each reaches the correct next node in a supported integration. |
+| Write branches that can rejoin around shared text | [ink](https://www.inklestudios.com/ink/) | Prototype a choice that changes a variable, then verify both paths can reach the ending and still reflect the earlier decision. |
+
+Test keyboard interaction in your game, not just the text preview. Use a long localized line to check that layout remains readable.
+
 ## Move level layout out of your code
 
 | Need | Tool | First check |
