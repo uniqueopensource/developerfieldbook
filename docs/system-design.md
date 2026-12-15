@@ -1,0 +1,38 @@
+# System design and computer science foundations
+
+[Toolkit home](../README.md) · [All chapters](README.md)
+
+Design a campus club reporting service. An organizer uploads a CSV, gets a report ID, and checks its status. A repeated request with the same idempotency key must not create a second job. If a new upload fails validation, the last successful report stays available.
+
+Start with one API, a database, and a worker in the same codebase. Keep metadata and job state in the database and keep sample CSVs and reports on disk. Add infrastructure when a measured constraint justifies it.
+
+## Estimate before building
+
+These are exercise assumptions, not benchmark results. MB and GB use decimal units.
+
+| Assumption | Estimate | What to check |
+| --- | --- | --- |
+| 2,400 uploads over 8 hours | 0.083 uploads/sec on average | A daily average hides a deadline rush. |
+| 600 uploads in the busiest 10 min | 1 upload/sec during that window | Test at peak, not average. |
+| 2 MB per upload, kept for 30 days | 144 GB of raw inputs | Add output, backups and overhead separately. |
+| A worker takes 2 seconds per report | 0.5 reports/sec; roughly 300 jobs queued during the peak | Roughly 10 minutes to drain after arrivals stop, assuming steady processing. |
+
+Three workers would nominally process 1.5 reports/sec. Measure before relying on that number: disk, CPU, and database access can limit scaling. If report age exceeds its target, consider adding capacity, limiting intake, or changing the promise.
+
+## Put the fundamentals to work
+
+| Foundation | Exercise |
+| --- | --- |
+| Data structures | Compare all-pairs duplicate detection with a hash set. Double the input and measure time and memory. The first grows quadratically; the set scan takes expected linear time with extra space. |
+| Transactions and concurrency | Add a [database unique constraint](https://www.postgresql.org/docs/current/ddl-constraints.html) for account ID plus idempotency key. Write metadata and a job in the same transaction. Same key plus same input gets the existing report ID; reject reuse with different input. |
+| HTTP and retries | Queue work and return 202 with a status URL. Keep GET read-only. A response can be lost after the server accepts work; check [HTTP semantics](https://www.rfc-editor.org/rfc/rfc9110.html#section-9.2.2) and [bounded retries](https://aws.amazon.com/builders-library/timeouts-retries-and-backoff-with-jitter/). |
+| Measurement | Record error rate, oldest queued job age, saturation and completion p95. An upload response can be fast while reports are late. See [Google’s monitoring guide](https://sre.google/sre-book/monitoring-distributed-systems/). |
+
+## Prove the promise locally
+
+- Send two identical submissions at once with one key. Both return the same ID and only one job exists.
+- Stop the worker during a synthetic report job and restart it. Verify the queue recovers or marks the job failed after bounded attempts; no partial output replaces the last successful report.
+- Submit a file missing a required column. Identify the column without deleting the previous report.
+- Feed one synthetic job per second for ten minutes. Compare one worker with three, record queue age and completion p95, and explain the next bottleneck.
+
+Upstream references: [System Design Primer](https://github.com/donnemartin/system-design-primer) for design study and interview examples, and [Every Programmer Should Know](https://github.com/mtdvio/every-programmer-should-know) for a broader foundations reading map. The example, estimates and acceptance cases are original.
