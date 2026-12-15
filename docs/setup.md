@@ -30,3 +30,15 @@ Create README.md before staging. If Git asks for author info, follow [GitHub’s
 ## Troubleshoot in five minutes
 
 Check the tool version, working folder, exact command, first useful error line, and whether the problem reproduces in a fresh folder. For a web request, check the URL, status, and response in the Network tab. For shared bug reports, include a small sample without personal data or secrets. When a CI job differs from your laptop, compare runtime version, environment variables and filesystem paths first.
+
+
+## Make team setup consistent before the first commit
+
+| Job | Choose | Verify before rolling it out |
+| --- | --- | --- |
+| Share basic editor settings | [EditorConfig](https://editorconfig.org/) | Open the same file in two supported editors and check indentation and line endings. This complements a formatter; it does not replace one. |
+| Run repository hooks across ecosystems | [pre-commit](https://pre-commit.com/) | Pin hook versions. Start with a harmless formatter and document the one command that runs all checks locally. Keep the same checks in CI. |
+| Use Git hooks in a mixed-language monorepo | [Lefthook](https://lefthook.dev/) | Try two small independent checks and decide which can run in parallel. Do not require all developers to install both hook systems. |
+| Share a project command across shells | [Task](https://taskfile.dev/) | Put one existing test command in a Taskfile and try it from a fresh checkout on the OSes your team supports. Keep command dependencies explicit. |
+
+Choose one hook runner at most. Review hook commands like any other dependency, prefer non-modifying checks in CI, and avoid executing unreviewed hook configurations from repositories you do not trust.
