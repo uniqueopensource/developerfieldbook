@@ -32,6 +32,15 @@ Create README.md before staging. If Git asks for author info, follow [GitHub’s
 Check the tool version, working folder, exact command, first useful error line, and whether the problem reproduces in a fresh folder. For a web request, check the URL, status, and response in the Network tab. For shared bug reports, include a small sample without personal data or secrets. When a CI job differs from your laptop, compare runtime version, environment variables and filesystem paths first.
 
 
+## Restore a small workstation config on a clean machine
+
+| Need | Tool | First check |
+| --- | --- | --- |
+| Apply machine-specific templates from a central source | [chezmoi](https://github.com/twpayne/chezmoi) | Start with one harmless alias in a disposable home directory, preview the change and confirm a machine-specific setting is preserved. |
+| Manage dotfiles with a familiar Git model | [yadm](https://yadm.io/docs/getting_started) | Add a single known configuration file and inspect the diff before committing anything. Restore it in a disposable home directory. |
+
+Never start by adding your entire home directory. Keep passwords, tokens and machine-specific files out of the repository unless you have a separate, appropriate way to manage them.
+
 ## Separate shell formatting from correctness
 
 | Need | Tool | Small test |
