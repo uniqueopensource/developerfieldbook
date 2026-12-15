@@ -4,6 +4,15 @@
 
 Use this when your own application will not start, a release is slower, or a build works locally but fails in CI. Start with read-only checks on systems you operate or have permission to inspect. For a suspected security incident, preserve evidence and follow your incident process before restarting or changing anything.
 
+## Measure one code path before changing it
+
+| Language | Tool | Small test |
+| --- | --- | --- |
+| .NET | [BenchmarkDotNet](https://benchmarkdotnet.org/articles/overview.html) | Compare two implementations using the same representative input and release settings. Record timing spread and, when relevant, allocations. |
+| Rust | [Criterion](https://docs.rs/criterion/latest/criterion/) | Benchmark a parser on the same small and larger fixtures. Separate fixture setup from the measured call and check variability before reporting a win. |
+
+First verify that both versions return the same results. A microbenchmark isolates one operation; confirm the real workflow separately before claiming the whole app got faster.
+
 ## Record the first useful evidence
 
 Capture affected versions and environments, first known failure and last known good time in UTC, exact symptom, release or commit ID, and a request/job ID if appropriate. Compare the code, runtime, dependencies, configuration, and infrastructure between the two runs. Redact credentials, private file names, and customer data before sharing logs.
