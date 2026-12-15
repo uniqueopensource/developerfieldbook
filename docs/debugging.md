@@ -36,6 +36,15 @@ Capture affected versions and environments, first known failure and last known g
 The diagnostic topics in [The Book of Secret Knowledge](https://github.com/trimstray/the-book-of-secret-knowledge) informed this original runbook. Follow the first-party docs above for tool usage. See the [release checks](quality.md) for the steps to take before an incident.
 
 
+## Narrow a regression to one change in history
+
+| Need | Tool | Small test |
+| --- | --- | --- |
+| Locate the first commit with a reproducible failure | [Git bisect](https://git-scm.com/docs/git-bisect) | In a clean throwaway checkout, choose one known good and one known bad revision. Use the same deterministic test at each step, then inspect the reported commit. |
+| Browse changes and stages in a terminal | [Lazygit](https://github.com/jesseduffield/lazygit) | Use a small practice repository to compare the working tree and staged diff, then confirm your view against Git before modifying shared history. |
+
+Do not guess on a revision whose dependencies cannot run. A bisect identifies a boundary for investigation; it does not prove the exact line or root cause.
+
 ## Optional tools for deeper debugging
 
 The runbook above starts with built-in logs and simple checks. Add a specialized tool only if it answers a specific question. Use a test machine or a host you operate, and keep diagnostic output private unless it is safe to share.
