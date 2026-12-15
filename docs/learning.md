@@ -15,6 +15,10 @@
 
 A recording is useful for orientation, but the written commands should remain copyable and work without the recording.
 
+## Write a small interactive Elixir lesson
+
+[Livebook](https://livebook.dev/). Use synthetic input to make a notebook that transforms a list and summarizes the result. Open the saved notebook in a fresh session and verify package setup is documented.
+
 ## Start with a four-week project
 
 | Week | Build | Evidence to keep |
