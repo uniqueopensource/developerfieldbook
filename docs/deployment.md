@@ -22,3 +22,15 @@
 ## Desktop and mobile releases
 
 Compare [Microsoft Store](https://learn.microsoft.com/en-us/windows/apps/publish/), [Google Play Console](https://support.google.com/googleplay/android-developer/answer/6112435) and [Apple Developer](https://developer.apple.com/programs/). SDK cost, account fee, testing rules, signing and review are separate. Test a fresh install and an update, verify privacy claims against actual behavior, and use screenshots of your own released app.
+
+
+## Tools for a repeatable software release
+
+| Job | Tool | First check |
+| --- | --- | --- |
+| Draft changelog and version PRs | [Release Please](https://github.com/googleapis/release-please) | Try one package. Confirm which changes count toward the version and review generated notes. |
+| Coordinate versions across a JavaScript workspace | [Changesets](https://github.com/changesets/changesets) | Test a change affecting one package and a dependent package. Review both versions before publishing. |
+| Build Go binaries for multiple platforms | [GoReleaser](https://goreleaser.com/) | Start with a snapshot build. Run the extracted binary on a supported target. Check which features need Pro. |
+| Verify release identity | [Sigstore and Cosign](https://docs.sigstore.dev/) | Verify the expected signing identity and issuer, not just the presence of a signature. Keep signing permissions out of untrusted PR workflows. |
+
+Build the artifact from the intended tag, test the actual download in a clean environment, verify it, and reinstall from the public channel to confirm the published version. Start with the simplest tool your release process needs.
