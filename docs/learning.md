@@ -2,6 +2,10 @@
 
 [Fieldbook home](../README.md) · [All guides](README.md)
 
+## Check that a notebook can rerun from scratch
+
+[marimo](https://docs.marimo.io/). Build a small chart from a parameterized source. Change an upstream value and verify only the dependent outputs need to change, then rerun in a fresh environment. Pin packages and make any input files explicit.
+
 ## Record a command-line walkthrough without showing private data
 
 | Need | Tool | Small test |
