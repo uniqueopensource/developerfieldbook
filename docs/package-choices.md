@@ -12,6 +12,10 @@ Use this after [language setup](languages.md) when you are deciding whether to a
 | A CLI | [argparse](https://docs.python.org/3/library/argparse.html) or [Click](https://click.palletsprojects.com/) for a growing command tree. | [util.parseArgs](https://nodejs.org/api/util.html#utilparseargsconfig) or [Commander](https://github.com/tj/commander.js) for subcommands and help. |
 | Tests | [unittest](https://docs.python.org/3/library/unittest.html) or [pytest](https://docs.pytest.org/) when fixtures and parametrized tests help. | [node:test](https://nodejs.org/api/test.html), or [Vitest](https://vitest.dev/guide/) when tests should share Vite configuration. |
 
+## Parse Markdown without hand-written regular expressions
+
+[markdown-it](https://github.com/markdown-it/markdown-it). Parse a small guide with links, fenced examples, and inline code. Verify the token list distinguishes real links from code text and keep raw HTML disabled unless there is a reviewed need.
+
 ## Make the dependency earn its place
 
 1. Write one observable requirement: “Keep SKU 00974 unchanged and identify an invalid row.” Use made-up input.
