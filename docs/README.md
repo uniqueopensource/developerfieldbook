@@ -15,6 +15,12 @@ Pick a small project and follow the path from setup to release. Each guide inclu
 | [7. Hosting, deployment and releases](deployment.md) | Pick a host by workload and budget, publish, and plan a rollback. |
 | [8. Testing and collaboration](quality.md) | Choose useful tests, prepare a release, and report evidence in a PR. |
 | [9. Learning and student projects](learning.md) | Follow a four-week plan, check education benefits, and build a portfolio. |
+| [10. Developer tools directory](tool-directory.md) | Compare tools for editors, shells, APIs, testing, CI, databases, analytics and cloud. |
+| [11. Developer roadmaps by role](roadmaps.md) | Plan and ship a small project in ten developer paths. |
+| [12. Self-hosted software](self-hosted.md) | Compare services for your own server and rehearse a backup restore. |
+| [13. Discovery library and original sources](discovery.md) | Browse specialist lists and all four complete reference catalogs. |
+
+
 
 **Suggested paths:** Student → 1, 2, 9. App builder → 1, 3 or 4, 7, 8. Game creator → 5 and 8. AI developer → 2, 6 and 8.
 
