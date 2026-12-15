@@ -1,0 +1,27 @@
+# Defensive debugging runbook
+
+[Toolkit home](../README.md) · [All chapters](README.md)
+
+Use this when your own application will not start, a release is slower, or a build works locally but fails in CI. Start with read-only checks on systems you operate or have permission to inspect. For a suspected security incident, preserve evidence and follow your incident process before restarting or changing anything.
+
+## Record the first useful evidence
+
+Capture affected versions and environments, first known failure and last known good time in UTC, exact symptom, release or commit ID, and a request/job ID if appropriate. Compare the code, runtime, dependencies, configuration, and infrastructure between the two runs. Redact credentials, private file names, and customer data before sharing logs.
+
+| Symptom | First check | Useful signal |
+| --- | --- | --- |
+| Tests pass locally but CI fails | Find the first failed step in [GitHub Actions logs](https://docs.github.com/en/actions/how-tos/monitor-workflows/use-workflow-run-logs). | Compare runtime, install command, working directory and lockfile before investigating later failures. |
+| A Linux service will not start | Review its own [systemd journal](https://www.freedesktop.org/software/systemd/man/latest/journalctl.html) on an approved host. | Missing config, working-directory mismatch, or a dependency not ready. Do not relax permissions to hide a startup error. |
+| A Windows app cannot find a file | Use [Microsoft Process Monitor](https://learn.microsoft.com/en-us/sysinternals/downloads/procmon) on a test machine, filtered to your app. | Identify the attempted path and distinguish missing-file from access-denied errors. |
+| A Docker container exits | Use [Docker logs](https://docs.docker.com/reference/cli/docker/container/logs/) scoped to your container and failure window. | Compare intended image and mounts; record variable names, not values. |
+| A Kubernetes workload restarts | Read [pod events and container logs](https://kubernetes.io/docs/tasks/debug/debug-application/debug-running-pod/) in your namespace before deleting anything. | Separate startup, probes, out-of-memory, and image availability. |
+| A release is slower | Compare equal traffic windows and representative [OpenTelemetry traces](https://opentelemetry.io/docs/concepts/signals/) for the same endpoint. | Identify the first slow component; track latency, volume and errors together. |
+
+## Verify one fix at a time
+
+1. Recreate the normal failure in staging with synthetic data. If it only occurs in production, say so and use the approved change path.
+2. Run the same check before and after one proposed change. Record expected and actual behavior. For example, correct a config path in staging and verify a normal export and a missing-config message.
+3. Verify recovery using the approved deployment or rollback process. Check the original workflow and one nearby workflow that was already working. Monitor over a normal traffic window.
+4. Record the symptom, last good release, useful evidence, fix or rollback, test results, and remaining follow-up. Add a test or alert that would catch a repeat.
+
+The diagnostic topics in [The Book of Secret Knowledge](https://github.com/trimstray/the-book-of-secret-knowledge) informed this original runbook. Follow the first-party docs above for tool usage. See the [release checks](quality.md) for the steps to take before an incident.
