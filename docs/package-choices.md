@@ -38,3 +38,15 @@ These fill gaps in the short comparison above. Try them on a small project befor
 | Test real-looking edge cases | [Hypothesis](https://hypothesis.readthedocs.io/) for generated test inputs. | [fast-check](https://fast-check.dev/) for generated inputs in JavaScript or TypeScript. | Start with a simple property, such as preserving the same IDs after a round trip. |
 
 If a built-in feature already meets the requirement, keep it. This table is for choosing a candidate, not a benchmark ranking.
+
+
+## Packaging and publishing Python tools
+
+| Need | Option | How to check it |
+| --- | --- | --- |
+| Define a package and build backend | [Hatch](https://hatch.pypa.io/latest/) | Define the project in pyproject.toml. Install the built wheel into a fresh virtual environment away from the source tree. |
+| Produce wheels with native code | [cibuildwheel](https://cibuildwheel.pypa.io/) | Start with one supported Python version and architecture. Run an import test against the wheel on each platform you advertise. |
+| Check release files and registry metadata | [Twine](https://twine.readthedocs.io/) | Check package metadata and the long description before publishing. Use TestPyPI for rehearsal and avoid mixing untrusted test dependencies with production installs. |
+| Publish from an approved workflow | [PyPI Trusted Publishing](https://docs.pypi.org/trusted-publishers/) | Limit which repository, workflow and environment can publish. Test the distribution separately and keep publication rights away from untrusted PR runs. |
+
+A source checkout running successfully is not proof the package works. From a fresh environment, install the intended wheel, import it or run its CLI, and verify the version. Keep release instructions next to the package metadata.
