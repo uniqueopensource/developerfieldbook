@@ -24,6 +24,10 @@ Do not build sentences by joining translated fragments. Check a long label at a 
 | Workflow automation | [n8n](https://n8n.io/pricing/) | Check [self-hosting and commercial usage terms](https://docs.n8n.io/sustainable-use-license/); test on synthetic data before connecting accounts. |
 | Emails, icons and type | [React Email](https://react.email/docs/introduction), [Lucide](https://lucide.dev/guide/), [Google Fonts](https://fonts.google.com/) | Test real email clients; check each font or asset license; keep production mail out of test environments. |
 
+## Test the first interaction on a server-rendered page
+
+[Qwik](https://qwik.dev/docs/). Use one page with a button that needs client-side behavior. On a clean browser session, check first interaction and JavaScript loading before adding more framework features. Analyze the production build instead of relying on the dev server.
+
 ## Build and review a first page
 
 1. Sketch a single flow: a visitor lands on a campus events page, filters by day, opens an event and can go back. Define the loading, empty and error states before coding. Start with static sample data.
