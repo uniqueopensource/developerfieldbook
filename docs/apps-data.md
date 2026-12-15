@@ -19,3 +19,15 @@ Make two fake weekly stock CSVs. Read both, map SKU and Item Code to one ID fiel
 ## A first app that survives install and update
 
 Start with one flow: select a file, inspect results, then save a copy. Test cancel, an unreadable file, large text scale, a small window, and offline behavior. Report permission requirements in plain language. On mobile, test rotation/background-and-return and an older supported device. On desktop, try a fresh install and an update without overwriting user settings. Follow the [store release checklist](deployment.md#desktop-and-mobile-releases).
+
+
+## Data quality and publishing tools
+
+| Need | Tool | First useful check |
+| --- | --- | --- |
+| Inspect a CSV before loading SQL | [csvkit](https://csvkit.readthedocs.io/en/latest/) | Review column names, row counts and blank values. Treat product or account IDs as text and verify leading zeros survive. |
+| Share a browsable dataset | [Datasette](https://docs.datasette.io/en/stable/) | Open a small synthetic SQLite file locally. Check which tables, rows and metadata are visible before hosting or sharing anything. |
+| Apply reusable data rules | [Great Expectations Core](https://docs.greatexpectations.io/docs/home/) | Start with one required-field and one uniqueness check. Fail the pipeline on a known bad fixture and confirm error output does not expose private values. |
+| Transform data with versioned SQL | [dbt](https://docs.getdbt.com/) | Build one staging model plus one report against a supported database. Add a not-null or unique test and compare totals to the raw data. Hosted plans and warehouse use may cost extra. |
+
+Start with one weekly report. Save a deliberately broken input and make sure it is rejected before the last successful export gets replaced.
