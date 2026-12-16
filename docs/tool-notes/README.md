@@ -1,6 +1,6 @@
 # Developer tool notes
 
-[Toolkit home](../../README.md) · [Full handbook](../README.md) · [Tool directory](../tool-directory.md)
+[Toolkit home](../../README.md) · [Full handbook](../README.md) · [Tool directory](../tool-directory.md) · [Standalone tool notes](catalog/)
 
 Browse practical notes by topic. Each note links to the tool’s official source and gives a small exercise you can try.
 
