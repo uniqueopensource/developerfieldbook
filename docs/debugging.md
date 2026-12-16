@@ -84,3 +84,9 @@ The runbook above starts with built-in logs and simple checks. Add a specialized
 | Is the slowdown tied to resource pressure? | [btop](https://github.com/aristocratos/btop) | Compare CPU, memory, disk and process activity over the problem window. | Open-source monitor. A screenshot is a clue, not proof of a root cause. |
 
 Example: If a CSV export slows down, reproduce it on one synthetic file. Use a timing tool to establish the slowdown, then a profiler to locate the slow step. Run the timing again with profiling off after the change. Store the input size and tool versions so someone else can repeat the comparison.
+
+### Sample a slow Python process with Austin
+
+[Austin](https://github.com/P403n1x87/austin). An open-source sampler for CPython application profiling. Use it on a process you started with non-sensitive test inputs. Platform permission and process visibility can affect sampling.
+
+**Try it:** Run a short local program that does both a busy loop and a blocking wait. Sample two runs under the same load, and record which functions show up. A sampled trace points to work worth investigating; it is not an exact count of calls.
