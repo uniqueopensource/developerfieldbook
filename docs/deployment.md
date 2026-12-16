@@ -85,3 +85,9 @@ Build the artifact from the intended tag, test the actual download in a clean en
 ## Give a Rust workspace explicit release steps
 
 [cargo-release](https://github.com/crate-ci/cargo-release). Use a throwaway workspace to preview the planned version and tag changes. Review generated steps and avoid publishing or pushing a tag during rehearsal.
+
+### Rehearse a container release with Kamal
+
+[Kamal](https://kamal-deploy.org/docs/installation/). An open-source deployment tool for containerized applications on servers you manage. It does not include a server or a managed database, so plan hosting, image storage, and maintenance separately.
+
+**Try it:** On a disposable service, publish two distinguishable releases and rehearse going back to the first. Verify a health endpoint returns the expected build identifier. Use test-only secrets and do not assume an app rollback restores database schema or data.
