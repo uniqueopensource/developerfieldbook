@@ -82,3 +82,9 @@ Use both the static check and an old/new client fixture. A successful parse does
 | What happens when the same upload arrives twice? | [PlantUML](https://plantuml.com/sequence-diagram) | Draw the organizer, API, database, and worker as participants. Show the first submission creating a job and the second reading its existing ID. Mark the two outcomes so the reviewer can follow the repeated request. |
 
 A structural diagram shows responsibilities; a sequence diagram shows order. Use both only if they answer different questions. Review the labels against the implementation, and keep examples free of private hostnames, credentials, and customer data.
+
+### Render architecture diagrams with Mermaid CLI
+
+[Mermaid CLI](https://github.com/mermaid-js/mermaid-cli). An open-source command-line renderer for Mermaid sources. Keep the source beside architecture notes if your team needs both a reviewable text diff and a static SVG export.
+
+**Try it:** Draw a client, service and database with directional arrows. Render the SVG twice, change one dependency, then compare output and source. Verify important labels are also described in prose so critical information survives outside the image.
