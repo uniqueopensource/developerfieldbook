@@ -20,6 +20,7 @@ Browse practical notes by topic. Each note links to the tool’s official source
 
 ## Databases and data tools
 
+- [Process small datasets locally](local-data-toolkit.md)
 - [Apache ECharts](echarts.md): Make a dashboard chart handle missing values.
 - [DataFusion](data-uri-query.md): Read a small local dataset using a SQL engine.
 - [Kysely + jOOQ](typed-sql-query-tools.md): Keep SQL visible while checking query types.
@@ -43,6 +44,7 @@ Browse practical notes by topic. Each note links to the tool’s official source
 
 ## Game development
 
+- [Prototype and debug a 2D game](game-production.md)
 - [Rapier](rapier.md): Test collisions in a small game prototype.
 - [Rive](rive.md): Check animation state changes before adding art.
 - [Yarn Spinner + ink](game-dialogue-scripting.md): Test a conversation before adding art or voice.

@@ -71,3 +71,7 @@ Start with one weekly report. Save a deliberately broken input and make sure it 
 ## Describe tabular data before handing it over
 
 [Frictionless](https://framework.frictionlessdata.io/). Define a small table schema with a required field and a type. Validate clean and broken CSV fixtures and confirm the report points to the relevant row.
+
+### Practical tool notes
+
+- [Process small datasets locally](tool-notes/local-data-toolkit.md)
