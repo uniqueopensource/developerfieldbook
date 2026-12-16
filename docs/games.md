@@ -72,3 +72,7 @@ Keep the editable artwork and credits beside the export instructions. A generate
 | Paint collision zones and place entities with typed fields | [LDtk](https://ldtk.io/) | Use an integer-grid layer for walls and an entity layer for spawn points. Check that your engine's importer supports the selected LDtk export and reads the fields you use. |
 
 Use either editor to make one room with a wall, a spawn, and an exit. Move the exit in the editor and reload the game without touching source code. A good first import preserves collision and entity positions. Open the exported game from a fresh folder to catch missing tilesets or absolute asset paths.
+
+### Practical tool notes
+
+- [Prototype and debug a 2D game](tool-notes/game-production.md)
