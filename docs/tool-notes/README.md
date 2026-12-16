@@ -6,6 +6,7 @@ Browse practical notes by topic. Each note links to the tool’s official source
 
 ## AI, models, and experiments
 
+- [Evaluate a small AI feature before launch](ml-quality.md)
 - [MLflow](mlflow-tracking.md): Record what changed between two model runs.
 - [ONNX Runtime](onnx-runtime.md): Check a model export against its original outputs.
 - [OpenVINO](openvino.md): Compare inference on a CPU with a known baseline.
@@ -37,6 +38,7 @@ Browse practical notes by topic. Each note links to the tool’s official source
 
 ## Documentation and learning resources
 
+- [Publish small documentation sites](docs-publishing.md)
 - [codespell](codespell.md): Catch common typos without rewriting code examples.
 - [mdformat](mdformat.md): Check that Markdown formatting is repeatable.
 - [VitePress](vitepress.md): Build a preview for a small documentation site.
@@ -49,6 +51,7 @@ Browse practical notes by topic. Each note links to the tool’s official source
 
 ## Languages and formatting
 
+- [Explore another programming language](language-labs.md)
 - [Hanami](hanami.md): Try a small Ruby application with a clean boundary.
 - [Kivy](kivy.md): Verify a Python touch interface at two sizes.
 - [ktlint](ktlint.md): Keep Kotlin formatting consistent across editors.
@@ -60,6 +63,7 @@ Browse practical notes by topic. Each note links to the tool’s official source
 
 ## Libraries and tools
 
+- [Build a friendlier command-line tool](cli-tools.md)
 - [deptry](deptry.md): Find missing or unused Python dependency declarations.
 
 ## Self-hosted software

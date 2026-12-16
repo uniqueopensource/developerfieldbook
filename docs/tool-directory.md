@@ -50,3 +50,7 @@ See the [AI pricing chapter](ai.md), [shipping guide](deployment.md) and [self-h
 | Consistent language and terminology | [Vale](https://vale.sh/docs/) | Start with a short project vocabulary. Check for useful warnings without enforcing style rules inside code examples. |
 
 Pick one publishing framework and start with one build command. Keep the README as the entry point, and confirm that a direct link to a guide works on the deployed site. A passing build does not tell you whether people can follow the instructions; ask a new reader to try one tutorial.
+
+### Practical tool notes
+
+- [Publish small documentation sites](tool-notes/docs-publishing.md)
