@@ -71,3 +71,9 @@ Keep the schema with the application and version it. Schema validation checks sh
 | Prepare a WinGet manifest | [Windows Package Manager Manifest Creator](https://github.com/microsoft/winget-create) | Use the actual release installer URL, review package identifier and supported architecture, and verify the installer hash. Manifest generation is not approval or publication. |
 
 Use a snapshot of a clean VM. Test the previous release before installing the new one, verify user data survives the update, and check that uninstall leaves user data and unrelated settings alone.
+
+### Check HTTP contracts with Hurl
+
+[Hurl](https://hurl.dev/docs/). An open-source command-line runner for text-based HTTP tests. It is useful for a few repeatable requests without needing a graphical client.
+
+**Try it:** Start a local test app and write checks for a normal response and a missing resource. Assert both the status and one stable body value. Use only local or authorized fixtures; keep private endpoints and authorization values out of saved examples.
