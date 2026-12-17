@@ -36,6 +36,12 @@ Write the failing test first when practical. Use this table in a PR:
 
 Report tests you actually ran and label what remains unverified. A passing unit test does not prove an app works on a different OS or browser. Before a release, try fresh setup with a sample user account, test rollback, and ensure documentation agrees with what shipped.
 
+## Replay a local integration failure
+
+[TwinFork](https://uniqueoss.com/docs/twinfork) is a free, MIT-licensed CLI for branching disposable test environments, comparing behavior and replaying failures. Use it alongside your tests when a failing run depends on several services or on seeded data.
+
+**Try it:** Run the guide’s checkout demo with synthetic data. Confirm that the payment failure reproduces, that the reduced case still fails, and that the final check passes after reset. Run on Linux or macOS; on Windows use WSL2. Keep production credentials and customer data out of replays.
+
 ## Dependencies, permissions and publishing
 
 - Record supported runtimes and commit lockfiles where appropriate. Read the upstream release notes before major upgrades and confirm licenses for dependencies and assets.
