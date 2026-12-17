@@ -63,3 +63,9 @@ These checks complement duplicate-link detection: a unique link can still be bro
 4. Note what you tried and what you did not verify. If an entry is outdated, submit a source and correction through [our contribution guide](../CONTRIBUTING.md).
 
 The Toolkit links to all four collections so readers can browse their full catalogs without relying on a stale copy. The Toolkit’s tables, shortlists, project ideas, and checklists are original. No affiliation with a listed upstream project is implied.
+
+### Record design tradeoffs as decision records
+
+[ADR GitHub organization](https://adr.github.io/). A community-maintained library of templates and examples for Architecture Decision Records. It helps teams record why they chose an option rather than writing a history of every discussion.
+
+**Try it:** Document one reversible decision in a demo project. State the context, two alternatives, the decision and when to revisit it. Keep proprietary details out of public examples.
