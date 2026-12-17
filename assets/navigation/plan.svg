@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="238" height="90" viewBox="0 0 238 90" role="img" aria-labelledby="title desc">
+  <title id="title">Plan a project</title><desc id="desc">Agile · Waterfall · hybrid</desc>
+  <rect x="1" y="1" width="236" height="88" rx="13" fill="#101513" stroke="#496259" stroke-width="2"/>
+  <rect x="13" y="18" width="54" height="54" rx="11" fill="#192722"/>
+  <g transform="translate(21 26)" color="#ffd5db" fill="none" stroke="#ffd5db" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="7" y="8" width="24" height="22" rx="3"/><path d="M19 8v22m-8-16h4m-4 5h4m8-5h4m-4 5h3m-3 5h4"/></g>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <text x="79" y="41" fill="#f2f8f4" font-size="17" font-weight="700">Plan a project</text>
+    <text x="79" y="60" fill="#cee0d6" font-size="11">Agile · Waterfall · hybrid</text>
+  </g>
+  <path d="M215 20h8v8m0-8-9 9" fill="none" stroke="#ffd5db" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="238" height="90" viewBox="0 0 238 90" role="img" aria-labelledby="title desc">
+  <title id="title">AI tools</title><desc id="desc">Agents · models · pricing</desc>
+  <rect x="1" y="1" width="236" height="88" rx="13" fill="#101513" stroke="#496259" stroke-width="2"/>
+  <rect x="13" y="18" width="54" height="54" rx="11" fill="#192722"/>
+  <g transform="translate(21 26)" color="#d9c1ff" fill="none" stroke="#d9c1ff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M18 6v6m8-2-3 4m7 8h-5M8 22h5m-2-12 3 4"/><rect x="12" y="14" width="14" height="14" rx="4"/><path d="M18 19v5m-2.5-2.5h5M19 28v4"/></g>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <text x="79" y="41" fill="#f2f8f4" font-size="17" font-weight="700">AI tools</text>
+    <text x="79" y="60" fill="#cee0d6" font-size="11">Agents · models · pricing</text>
+  </g>
+  <path d="M215 20h8v8m0-8-9 9" fill="none" stroke="#d9c1ff" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
