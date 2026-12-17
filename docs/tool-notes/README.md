@@ -1,8 +1,8 @@
 # Developer tool notes
 
-[Toolkit home](../../README.md) · [Full handbook](../README.md) · [Tool directory](../tool-directory.md) · [Standalone tool notes](catalog/)
+[Toolkit home](../../README.md) · [Full handbook](../README.md) · [Tool directory](../tool-directory.md) · 🗂️ [Browse every standalone note by topic](catalog-index.md)
 
-Browse practical notes by topic. Each note links to the tool’s official source and gives a small exercise you can try.
+Start with the featured notes below, or open the full topic index above. Each note links to an official source and gives you a small exercise to try.
 
 ## AI, models, and experiments
 

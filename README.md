@@ -4,20 +4,21 @@
 
 An open-source developer toolkit and programming roadmap for students and software developers. Find free and paid tools for Python and JavaScript, web and mobile apps, game development, databases, DevOps, testing, and AI coding. Start with what you want to build, then open the guide that fits.
 
-[Full handbook](docs/README.md) · [Tool directory](docs/tool-directory.md) · [Tool notes](docs/tool-notes/README.md) · [Suggest a tool or correction](CONTRIBUTING.md)
+📘 [Full handbook](docs/README.md) · 🧰 [Tool directory](docs/tool-directory.md) · 🗂️ [All tool notes](docs/tool-notes/catalog-index.md) · ⭐ [Featured guides](docs/tool-notes/README.md) · 🤝 [Contribute](CONTRIBUTING.md)
 
 ## Find what you need
 
 | I want to… | Start here |
 | --- | --- |
-| Learn Python, JavaScript, or another language | [Languages and frameworks](docs/languages.md) |
-| Build a website or a mobile app | [Web development](docs/web.md) · [Mobile and desktop development](docs/apps-data.md) |
-| Make my first game | [Game development](docs/games.md) |
-| Compare local and hosted AI coding tools | [AI tools, agents, and pricing](docs/ai.md) |
-| Test, deploy, and release a project | [Testing](docs/quality.md) · [Cloud and deployment](docs/deployment.md) |
-| Choose Agile, Waterfall, or a hybrid plan | [Delivery methods and workflow](docs/project-workflow.md) |
-| Set up VS Code or choose project packages | [VS Code and packages](docs/project-workflow.md#vs-code-extensions-and-packages) |
-| Pick a first project or find a specific tool | [Student learning paths](docs/learning.md) · [Tool directory](docs/tool-directory.md) |
+| 💻 Learn Python, JavaScript, or another language | [Languages and frameworks](docs/languages.md) |
+| 🌐 Build a website or a mobile app | [Web development](docs/web.md) · [Mobile and desktop development](docs/apps-data.md) |
+| 🎮 Make my first game | [Game development](docs/games.md) |
+| 🤖 Compare local and hosted AI coding tools | [AI tools, agents, and pricing](docs/ai.md) |
+| 🧪 Test, deploy, and release a project | [Testing](docs/quality.md) · [Cloud and deployment](docs/deployment.md) · [DevOps and reliability notes](docs/tool-notes/topics/infrastructure.md) |
+| 📋 Choose Agile, Waterfall, or a hybrid plan | [Delivery methods and workflow](docs/project-workflow.md) · [Project planning notes](docs/tool-notes/topics/planning.md) |
+| 🛠️ Set up VS Code or choose project packages | [VS Code and packages](docs/project-workflow.md#vs-code-extensions-and-packages) · [Editor and build tool notes](docs/tool-notes/topics/workstation.md) |
+| 🎓 Pick a first project or find a specific tool | [Student learning paths](docs/learning.md) · [All tool notes](docs/tool-notes/catalog-index.md) |
+| 🗃️ Work with data or compare databases | [Data and database notes](docs/tool-notes/topics/data.md) · [Data, mobile, and desktop guide](docs/apps-data.md) |
 
 If the Toolkit helps you find a tool or finish a project, star it so you can find it again.
 
@@ -25,15 +26,16 @@ If the Toolkit helps you find a tool or finish a project, star it so you can fin
 
 ## Contents
 
-- [Start here](#start-here)
-- [Languages and frameworks](#languages-and-frameworks)
-- [Everyday tools](#everyday-tools)
-- [Computer science and system design](#computer-science-and-system-design)
-- [Build without much code](#build-without-much-code)
-- [Games and creative work](#games-and-creative-work)
-- [Cloud and deployment](#cloud-and-deployment)
-- [AI plans and prices](#ai-plans-and-prices)
-- [Learning and first projects](#learning-and-first-projects)
+- 🧭 [Start here](#start-here)
+- 💻 [Languages and frameworks](#languages-and-frameworks)
+- 🛠️ [Everyday tools](#everyday-tools)
+- 🏛️ [Computer science and system design](#computer-science-and-system-design)
+- 🌐 [Build without much code](#build-without-much-code)
+- 🎮 [Games and creative work](#games-and-creative-work)
+- ☁️ [Cloud and deployment](#cloud-and-deployment)
+- 🤖 [AI plans and prices](#ai-plans-and-prices)
+- 🎓 [Learning and first projects](#learning-and-first-projects)
+- 🤝 [Contributing](#contributing)
 
 ## Start here
 
@@ -63,6 +65,8 @@ If the Toolkit helps you find a tool or finish a project, star it so you can fin
 
 ## Languages and frameworks
 
+
+- [Language and package notes](docs/tool-notes/topics/languages.md)
 
 - [Language handbook](docs/languages.md): Find official guides and choose a build and test setup.
 
@@ -102,6 +106,8 @@ Most entries above can be used locally without buying a hosting plan. Check each
 ## Everyday tools
 
 
+- [Testing and debugging notes](docs/tool-notes/topics/testing.md)
+
 - [Testing and collaboration](docs/quality.md): Check changes before shipping them.
 
 - [Defensive debugging](docs/debugging.md): Find the first useful clue and verify a fix.
@@ -128,11 +134,15 @@ Most entries above can be used locally without buying a hosting plan. Check each
 
 ## Computer science and system design
 
+- [System design and hardware notes](docs/tool-notes/topics/design.md)
+
 - [System design and computer science foundations](docs/system-design.md): Work through a complete reporting-service example, with estimates and test cases.
 
 
 ## Build without much code
 
+
+- [Web, UI, and accessibility notes](docs/tool-notes/topics/web.md)
 
 - [Web UI and visual builders](docs/web.md): Prototype an interface and test the result on a narrow screen.
 
@@ -155,6 +165,8 @@ Most entries above can be used locally without buying a hosting plan. Check each
 
 ## Games and creative work
 
+
+- [Game, graphics, and audio notes](docs/tool-notes/topics/creative.md)
 
 - [Game development guide](docs/games.md): Choose an engine, build a playable level, and check asset rights.
 
@@ -181,6 +193,8 @@ Most entries above can be used locally without buying a hosting plan. Check each
 ## Cloud and deployment
 
 
+- [Cloud and DevOps notes](docs/tool-notes/topics/infrastructure.md)
+
 - [Hosting and releases](docs/deployment.md): Deploy a first version, verify it works, and plan a rollback.
 
 
@@ -202,6 +216,8 @@ Most entries above can be used locally without buying a hosting plan. Check each
 
 ## AI plans and prices
 
+
+- [AI, models, and experiments](docs/tool-notes/README.md#ai-models-and-experiments)
 
 - [AI tools and agents](docs/ai.md): Compare local and hosted tools. Chat subscriptions and API usage are billed separately.
 
@@ -244,6 +260,8 @@ Use the smallest model that passes your own sample tasks. Keep secrets outside p
 
 ## Learning and first projects
 
+
+- [Learning and documentation notes](docs/tool-notes/topics/learning.md)
 
 - [Student paths and projects](docs/learning.md): Build something you can explain and share.
 

@@ -1,7 +1,7 @@
 # Developer Toolkit A–Z: documentation
 
 
-[Fieldbook home](../README.md)
+🧭 [Fieldbook home](../README.md) · 🗂️ [All tool notes by topic](tool-notes/catalog-index.md) · 📋 [Delivery methods and workflow](project-workflow.md)
 
 
 Pick a small project and follow the path from setup to release. Each guide includes practical steps and official sources instead of just tool names.
