@@ -76,3 +76,9 @@ Choose one hook runner at most. Review hook commands like any other dependency, 
 ## Measure caching in a JavaScript monorepo
 
 [Turborepo](https://turborepo.dev/docs). Run one task twice, change an input file, and verify only dependent tasks rerun. Check that outputs and environment inputs are declared correctly before sharing any cache.
+
+### Try zoxide for switching project folders
+
+[zoxide](https://github.com/ajeetdsouza/zoxide). A local command-line utility that remembers directories you visit so you can jump back by short names. Add it when several checkouts have similar paths; skip it on shared shells if you do not want a history of visited paths.
+
+**Try it:** In a personal test shell, visit two project folders with different names and jump back using the shorter label. Confirm the resolved path with your shell's working-directory command before running a build or Git command. Keep plain cd available if a match is ambiguous.
