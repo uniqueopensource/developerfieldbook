@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="238" height="90" viewBox="0 0 238 90" role="img" aria-labelledby="title desc">
+  <title id="title">Games and art</title><desc id="desc">Engines · graphics · audio</desc>
+  <rect x="1" y="1" width="236" height="88" rx="13" fill="#101513" stroke="#496259" stroke-width="2"/>
+  <rect x="13" y="18" width="54" height="54" rx="11" fill="#192722"/>
+  <g transform="translate(21 26)" color="#ffd2a0" fill="none" stroke="#ffd2a0" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M13 13h12c4 0 6 4 7 9 1 5-2 7-5 4l-3-3H14l-3 3c-3 3-6 1-5-4 1-5 3-9 7-9Z"/><path d="M11 19h6m-3-3v6m11-3h.01m3 2h.01"/></g>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <text x="79" y="41" fill="#f2f8f4" font-size="17" font-weight="700">Games and art</text>
+    <text x="79" y="60" fill="#cee0d6" font-size="11">Engines · graphics · audio</text>
+  </g>
+  <path d="M215 20h8v8m0-8-9 9" fill="none" stroke="#ffd2a0" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

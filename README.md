@@ -8,6 +8,18 @@ An open-source developer toolkit and programming roadmap for students and softwa
 
 ## Find what you need
 
+<p>
+  <a href="docs/languages.md"><img src="assets/navigation/code.svg" width="238" height="90" alt="Learn to code: Languages · packages"></a>
+  <a href="docs/web.md"><img src="assets/navigation/web.svg" width="238" height="90" alt="Web and apps: Interfaces · frameworks"></a>
+  <a href="docs/ai.md"><img src="assets/navigation/ai.svg" width="238" height="90" alt="AI tools: Agents · models · pricing"></a>
+</p>
+
+<p>
+  <a href="docs/games.md"><img src="assets/navigation/games.svg" width="238" height="90" alt="Games and art: Engines · graphics · audio"></a>
+  <a href="docs/tool-notes/topics/infrastructure.md"><img src="assets/navigation/ship.svg" width="238" height="90" alt="Test and ship: CI/CD · cloud · reliability"></a>
+  <a href="docs/project-workflow.md"><img src="assets/navigation/plan.svg" width="238" height="90" alt="Plan a project: Agile · Waterfall · hybrid"></a>
+</p>
+
 | I want to… | Start here |
 | --- | --- |
 | 💻 Learn Python, JavaScript, or another language | [Languages and frameworks](docs/languages.md) |
