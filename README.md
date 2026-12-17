@@ -15,6 +15,8 @@ An open-source developer toolkit and programming roadmap for students and softwa
 | Make my first game | [Game development](docs/games.md) |
 | Compare local and hosted AI coding tools | [AI tools, agents, and pricing](docs/ai.md) |
 | Test, deploy, and release a project | [Testing](docs/quality.md) · [Cloud and deployment](docs/deployment.md) |
+| Choose Agile, Waterfall, or a hybrid plan | [Delivery methods and workflow](docs/project-workflow.md) |
+| Set up VS Code or choose project packages | [VS Code and packages](docs/project-workflow.md#vs-code-extensions-and-packages) |
 | Pick a first project or find a specific tool | [Student learning paths](docs/learning.md) · [Tool directory](docs/tool-directory.md) |
 
 If the Toolkit helps you find a tool or finish a project, star it so you can find it again.
