@@ -8,6 +8,6 @@ Create interactive notebook controls.
 
 ## Try it
 
-Connect a local slider to a plot cutoff and confirm updates never send the underlying synthetic records outside the notebook.
+Connect a slider to a plot cutoff in a local notebook. Move it across two known values and check that the visible points match the expected synthetic rows at each cutoff.
 
 Use a disposable local project. For setup, supported versions, and terms, see the [official source](https://github.com/jupyter-widgets/ipywidgets).
