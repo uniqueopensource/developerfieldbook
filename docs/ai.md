@@ -50,3 +50,7 @@ At $0.25/$1.50, 10,000 input + 2,000 output tokens cost $0.0055 before extras. T
 ## AI media and machine learning
 
 [PyTorch](https://pytorch.org/tutorials/), [scikit-learn](https://scikit-learn.org/stable/), and [Hugging Face](https://huggingface.co/docs) cover training, evaluation, and models. For media, compare local [ComfyUI](https://docs.comfy.org/) with hosted [Adobe Firefly](https://www.adobe.com/products/firefly/plans.html), [Runway](https://runwayml.com/pricing), or [ElevenLabs](https://elevenlabs.io/pricing). Check credit renewal, output rights, consent for voices/likenesses, and rights to input media before making a public release.
+
+### Practical tool notes
+
+- [Evaluate a small AI feature before launch](tool-notes/ml-quality.md)

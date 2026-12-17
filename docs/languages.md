@@ -107,3 +107,7 @@ Check which WebAssembly and WASI versions the module expects. Give the module on
 | Run the same notebook with different inputs | [Papermill](https://papermill.readthedocs.io/en/latest/) | Execute with two small input fixtures and use a different output path per run. Keep parameters, versions and output evidence with the report. |
 
 A notebook that ran yesterday can still rely on hidden state. Restart the kernel and run from the first cell. Use fabricated inputs when sharing examples, and inspect both notebook outputs and paired text before committing.
+
+### Practical tool notes
+
+- [Explore another programming language](tool-notes/language-labs.md)

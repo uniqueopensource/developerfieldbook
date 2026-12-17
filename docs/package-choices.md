@@ -63,3 +63,7 @@ Separate generated code from custom adapters. Use one integration fixture for su
 | Publish from an approved workflow | [PyPI Trusted Publishing](https://docs.pypi.org/trusted-publishers/) | Limit which repository, workflow and environment can publish. Test the distribution separately and keep publication rights away from untrusted PR runs. |
 
 A source checkout running successfully is not proof the package works. From a fresh environment, install the intended wheel, import it or run its CLI, and verify the version. Keep release instructions next to the package metadata.
+
+### Practical tool notes
+
+- [Build a friendlier command-line tool](tool-notes/cli-tools.md)
