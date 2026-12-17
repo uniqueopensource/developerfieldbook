@@ -58,3 +58,9 @@ Keep credentials and real customer files out of the lesson and published output.
 - **Local note search:** search sample notes, rank matches, and test blank queries; add AI only if the baseline is too limited.
 
 Link to one clear demo and one readable repo per project. On a resume, describe the problem, what you built, and what you measured. Don’t claim performance or users you didn’t measure. For interviews, practice explaining why you chose the simplest stack, how you tested it, and what you’d change next.
+
+### Practice shell and Git with Software Carpentry
+
+[Software Carpentry](https://software-carpentry.org/lessons/). Free-to-read practical lesson materials for beginners. Reuse and attribution follow each lesson's terms; a hosted workshop can have its own enrollment rules.
+
+**Try it:** Complete one shell lesson on a fabricated data folder. Write down a command that listed the files and one that filtered them. Recreate the same result in a clean folder and explain why it works.
