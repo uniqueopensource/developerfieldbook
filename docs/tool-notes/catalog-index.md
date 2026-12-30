@@ -4,14 +4,14 @@
 
 [Toolkit home](../../README.md) · [Featured guides](README.md) · [Tool directory](../tool-directory.md)
 
-Browse 993 standalone notes. Each note links to an official source and includes a small exercise to try.
+Browse 994 standalone notes. Each note links to an official source and includes a small exercise to try.
 
 | Topic | Notes |
 | --- | ---: |
 | 💻 [Languages and packages](topics/languages.md) | 175 |
 | 🌐 [Web, UI, and accessibility](topics/web.md) | 181 |
 | 📱 [Mobile and desktop apps](topics/apps.md) | 27 |
-| 🗃️ [Data, databases, and AI evaluation](topics/data.md) | 85 |
+| 🗃️ [Data, databases, and AI evaluation](topics/data.md) | 86 |
 | 🛠️ [VS Code, build tools, and workstation setup](topics/workstation.md) | 92 |
 | 🧪 [Testing, debugging, and code quality](topics/testing.md) | 68 |
 | ☁️ [Cloud, DevOps, and reliability](topics/infrastructure.md) | 115 |

@@ -4,7 +4,7 @@
 
 [Toolkit home](../../../README.md) · [All tool notes](../catalog-index.md)
 
-85 practical notes, grouped by topic and sorted by name.
+86 practical notes, grouped by topic and sorted by name.
 
 ## Data
 
@@ -43,6 +43,7 @@
 - [Gatus](../catalog/gatus.md)
 - [H2 Database Engine](../catalog/h2-database-engine.md)
 - [Harlequin](../catalog/harlequin.md)
+- [Health Vietnam MCP](../catalog/health-vietnam-mcp.md)
 - [HSQLDB](../catalog/hsqldb.md)
 - [KeyDB](../catalog/keydb.md)
 - [lakeFS](../catalog/lakefs.md)
