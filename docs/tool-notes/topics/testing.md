@@ -4,7 +4,7 @@
 
 [Toolkit home](../../../README.md) · [All tool notes](../catalog-index.md)
 
-68 practical notes, grouped by topic and sorted by name.
+69 practical notes, grouped by topic and sorted by name.
 
 ## Testing
 
@@ -31,6 +31,7 @@
 - [NBomber](../catalog/nbomber.md)
 - [Paparazzi](../catalog/paparazzi.md)
 - [Pest](../catalog/pest.md)
+- [Prism localization testing](../catalog/prism-localization-testing.md)
 - [QuickCheck for Rust](../catalog/quickcheck-for-rust.md)
 - [QuickTheories](../catalog/quicktheories.md)
 - [React Cosmos](../catalog/react-cosmos.md)
