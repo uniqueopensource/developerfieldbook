@@ -4,7 +4,7 @@
 
 [Toolkit home](../../../README.md) · [All tool notes](../catalog-index.md)
 
-115 practical notes, grouped by topic and sorted by name.
+116 practical notes, grouped by topic and sorted by name.
 
 ## Cloud
 
@@ -78,6 +78,7 @@
 
 ## Monitoring
 
+- [12happy](../catalog/12happy.md)
 - [Alerta](../catalog/alerta.md)
 - [Bleemeo Glouton](../catalog/bleemeo-glouton.md)
 - [Cabourotte](../catalog/cabourotte.md)
