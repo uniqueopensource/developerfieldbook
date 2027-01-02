@@ -8,7 +8,6 @@ Start with what you want to build, then open the guide that fits.
 
 📘 [Full handbook](docs/README.md) · 🧰 [Tool directory](docs/tool-directory.md) · 🗂️ [All tool notes](docs/tool-notes/catalog-index.md) · ⭐ [Featured guides](docs/tool-notes/README.md) · 🤝 [Contribute](CONTRIBUTING.md)
 
-[![GitHub stars](https://img.shields.io/github/stars/uniqueopensource/developerfieldbook?logo=github&label=stars&color=F5B301)](https://github.com/uniqueopensource/developerfieldbook/stargazers)
 
 </div>
 
