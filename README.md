@@ -1,10 +1,27 @@
-# Developer Toolkit A–Z
+<div align="center">
+
+<h1>Developer Toolkit A–Z</h1>
+
+**An open-source developer toolkit and programming roadmap.**
+
+Start with what you want to build, then open the guide that fits.
+
+📘 [Full handbook](docs/README.md) · 🧰 [Tool directory](docs/tool-directory.md) · 🗂️ [All tool notes](docs/tool-notes/catalog-index.md) · ⭐ [Featured guides](docs/tool-notes/README.md) · 🤝 [Contribute](CONTRIBUTING.md)
+
+[![GitHub stars](https://img.shields.io/github/stars/uniqueopensource/developerfieldbook?logo=github&label=stars&color=F5B301)](https://github.com/uniqueopensource/developerfieldbook/stargazers)
+
+</div>
+
+**Windows, macOS and Linux**
+
+```sh
+git clone https://github.com/uniqueopensource/developerfieldbook
+cd developerfieldbook
+```
 
 ![Developer Toolkit A–Z by UniqueOSS. Choose your tools. Build your first project.](assets/toolkit-banner.svg)
 
-An open-source developer toolkit and programming roadmap for students and software developers. Find free and paid tools for Python and JavaScript, web and mobile apps, game development, databases, DevOps, testing, and AI coding. Start with what you want to build, then open the guide that fits.
-
-📘 [Full handbook](docs/README.md) · 🧰 [Tool directory](docs/tool-directory.md) · 🗂️ [All tool notes](docs/tool-notes/catalog-index.md) · ⭐ [Featured guides](docs/tool-notes/README.md) · 🤝 [Contribute](CONTRIBUTING.md)
+Find free and paid tools for Python and JavaScript, web and mobile apps, game development, databases, DevOps, testing, and AI coding. Start with what you want to build, then open the guide that fits.
 
 ## Find what you need
 
